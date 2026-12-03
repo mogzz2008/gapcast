@@ -62,6 +62,8 @@ def tick(now=None):
         navs, _ = {}, log.append(f"nav: {e}")
     pools = S.dex_tokens(live)
     bands = load(DATA / "backtest.json", {}).get("bands")
+    prev = load(DATA / "latest.json", {})
+    prev_rows = {r["symbol"]: r for r in prev.get("rows", [])}
 
     rows = []
     for a, ps in pools.items():
@@ -82,22 +84,38 @@ def tick(now=None):
             row["nav"] = n["nav"]
             row["nav_updated"] = n["updated"]
             row["nav_premium"] = p["price"] / n["nav"] - 1 if n["nav"] else None
+        cached = prev_rows.get(sym)
+        fresh = (cached and cached.get("pool") == p["address"] and cached.get("dex_close") and prev.get("last_session") == last
+                 and cached.get("spark") and now.timestamp() - cached["spark"][-1][0] < 3600 * 1.5)
+        if fresh:   # hourly candles only change once an hour: reuse them and keep GeckoTerminal calls low
+            row["spark"], row["dex_close"] = cached["spark"], cached["dex_close"]
+        else:
+            try:
+                candles = S.dex_hourly(p["address"], p["side"], limit=200)
+                row["spark"] = [[c[0], round(c[4], 6)] for c in candles[-72:]]
+                row["dex_close"] = dex_at_close(candles, last)
+            except Exception as e:  # noqa: BLE001
+                log.append(f"ohlcv {sym}: {e}")
+                row["spark"], row["dex_close"] = (cached or {}).get("spark"), (cached or {}).get("dex_close") if prev.get("last_session") == last else None
+        if cached and cached.get("last_close") and prev.get("last_session") == last and phase != "open":
+            row["last_close"] = cached["last_close"]
+            row["today_open"] = None
+            closes_ok = True
+        else:
+            closes_ok = False
         try:
-            candles = S.dex_hourly(p["address"], p["side"], limit=200)
-            row["spark"] = [[c[0], round(c[4], 6)] for c in candles[-72:]]
-            row["dex_close"] = dex_at_close(candles, last)
-        except Exception as e:  # noqa: BLE001
-            log.append(f"ohlcv {sym}: {e}")
-            row["dex_close"] = None
-        try:
+            if closes_ok:
+                raise StopIteration
             bars = S.nyse_daily(row["ticker"])
             closes = {d: c for d, o, c in bars}
             opens = {d: o for d, o, c in bars}
             row["last_close"] = closes.get(last)
             row["today_open"] = opens.get(nxt) if phase == "open" else None
+        except StopIteration:
+            pass
         except Exception as e:  # noqa: BLE001
             log.append(f"yahoo {sym}: {e}")
-            row["last_close"] = None
+            row["last_close"] = (cached or {}).get("last_close") if prev.get("last_session") == last else None
         if row.get("dex_close") and row["dex_price"]:
             g = implied_gap(row["dex_price"], row["dex_close"])
             row["implied_gap"] = g
