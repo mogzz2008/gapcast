@@ -204,3 +204,10 @@ async function livePrices() {
   } catch (e) { /* keep the agent snapshot */ }
 }
 boot().catch(e => { $('#phaseText').textContent = 'Could not load data'; console.error(e); });
+/* smooth scroll helper (also used by the demo recorder): G.scrollTo('#proof', 900) */
+G.scrollTo = (sel, ms = 900, off = 96) => new Promise(res => {
+  const y1 = sel === 0 ? 0 : document.querySelector(sel).getBoundingClientRect().top + scrollY - off, y0 = scrollY, t0 = performance.now();
+  const e = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  const f = t => { const k = Math.min(1, (t - t0) / ms); scrollTo(0, y0 + (y1 - y0) * e(k)); k < 1 ? requestAnimationFrame(f) : res(); }; requestAnimationFrame(f);
+});
+if (location.search.includes('video')) document.documentElement.classList.add('video');

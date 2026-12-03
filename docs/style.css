@@ -76,3 +76,4 @@ canvas{width:100%;height:auto;display:block}
 footer{max-width:1240px;margin:30px auto 0;padding:28px;border-top:1px solid #ffffff0d;color:#aab4d6;font-size:14px}
 @media (max-width:900px){.hero,.proof-grid,.two{grid-template-columns:1fr}h1{font-size:44px}.hc-big{font-size:64px}nav{display:none}.lrow,.ep{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+html.video{scrollbar-width:none}html.video::-webkit-scrollbar{display:none}html.video .tape{display:none}html.video .top{top:0}
