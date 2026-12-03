@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T18:01:04-05:00",
+ "generated_at": "2026-12-03T18:08:15-05:00",
  "lines": [
   "NYSE is closed for the night. Base is not.",
-  "Across 30 tokenized stocks on Base, $181.6M traded in the last 24 hours. The volume-weighted tape implies the market opens +0.82% on Friday, Dec 4.",
-  "Biggest implied gaps up: SNDK +5.35%, MSTR +2.91%, CRCL +1.82%.",
-  "Biggest implied gaps down: HIMS \u22120.97%, AMZN \u22120.75%, TSLA \u22120.63%.",
-  "High-confidence calls (move at least twice the usual error, liquid pool): SNDK, MSTR, CRCL.",
+  "Across 30 tokenized stocks on Base, $181.5M traded in the last 24 hours. The volume-weighted tape implies the market opens +0.31% on Friday, Dec 4.",
+  "Biggest implied gaps up: SNDK +4.79%, MSTR +2.13%, LITE +0.99%.",
+  "Biggest implied gaps down: MRNA \u22121.27%, ANT \u22121.18%, INTC \u22121.03%.",
+  "High-confidence calls (move at least twice the usual error, liquid pool): SNDK, MSTR.",
   "Track record since the pools opened: 700 opens, direction right 93% of the time when the tape moved over half a percent; the tape explains 74% of opening gaps.",
   "Research only. Not investment advice. Coinbase tokenized stocks are not available to US persons."
  ]
