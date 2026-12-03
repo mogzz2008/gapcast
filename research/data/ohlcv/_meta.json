@@ -1,0 +1,212 @@
+{
+ "NVDAc": {
+  "pool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+  "name": "NVDAc / USDC 0.49%",
+  "vol24": 35296537.6824655,
+  "created": "2026-10-22T02:50:49Z",
+  "n": 1030
+ },
+ "SNDKc": {
+  "pool": "0x2836e062a3fe75943a7f4a552e2365b98e414e75",
+  "name": "SNDKc / USDC 0.284%",
+  "vol24": 26733001.2274193,
+  "created": "2026-10-22T02:50:53Z",
+  "n": 1030
+ },
+ "ANTc": {
+  "pool": "0x599c4225fe90214795a0be228d20d7680f8ced15",
+  "name": "ANTc / USDC 0.05%",
+  "vol24": 18298592.6719404,
+  "created": "2026-11-19T14:35:15Z",
+  "n": 342
+ },
+ "GOOGLc": {
+  "pool": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+  "name": "GOOGLc / USDC 0.015%",
+  "vol24": 11808483.8308102,
+  "created": "2026-10-22T02:51:51Z",
+  "n": 1030
+ },
+ "MSTRc": {
+  "pool": "0x66dcd42e6314b287110922ae36cb2a8bdeecc153",
+  "name": "MSTRc / USDC 0.129%",
+  "vol24": 10921350.4693405,
+  "created": "2026-10-22T02:50:29Z",
+  "n": 1030
+ },
+ "AMZNc": {
+  "pool": "0x532e0f46d1e528507fc9454d5847c231f23bddf6",
+  "name": "AMZNc / USDC 0.26%",
+  "vol24": 10330371.8522443,
+  "created": "2026-10-22T02:54:19Z",
+  "n": 1030
+ },
+ "MUc": {
+  "pool": "0x41e21950362b1014bc629252ecfff8fca5f1646c",
+  "name": "MUc / USDC 0.025%",
+  "vol24": 10031167.8328737,
+  "created": "2026-10-22T02:50:18Z",
+  "n": 1030
+ },
+ "SPCXc": {
+  "pool": "0x880db7dda4407d99508574e680d067d1164b3cfe",
+  "name": "SPCXc / USDC 0.034%",
+  "vol24": 9845297.15882712,
+  "created": "2026-10-22T02:50:35Z",
+  "n": 1030
+ },
+ "METAc": {
+  "pool": "0xd072410fa13d242e1d53721bcf7af02e3455dc96",
+  "name": "METAc / USDC 0.177%",
+  "vol24": 9583280.04170587,
+  "created": "2026-10-22T02:50:37Z",
+  "n": 1030
+ },
+ "AAPLc": {
+  "pool": "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6",
+  "name": "AAPLc / USDC 0.483%",
+  "vol24": 7636999.89227368,
+  "created": "2026-10-22T02:54:19Z",
+  "n": 1030
+ },
+ "TSLAc": {
+  "pool": "0x7a33000372f3f028f074182ccb9d16cbeefbf920",
+  "name": "TSLAc / USDC 0.027%",
+  "vol24": 5703744.04982233,
+  "created": "2026-10-22T02:50:53Z",
+  "n": 1030
+ },
+ "MSFTc": {
+  "pool": "0x2740c0faab738f6e346e545fde02aef9b1a01ee7",
+  "name": "MSFTc / USDC 0.1%",
+  "vol24": 5119746.7027395,
+  "created": "2026-10-22T02:54:45Z",
+  "n": 1030
+ },
+ "AMDc": {
+  "pool": "0x138cb591c4a7d854d796e1906af8228d84cb7642",
+  "name": "AMDc / USDC 0.05%",
+  "vol24": 4569125.5438507,
+  "created": "2026-10-22T03:53:29Z",
+  "n": 1012
+ },
+ "ORCLc": {
+  "pool": "0x62b5452e80e50b047dcf6dd3fb6a1d266c678eb5",
+  "name": "ORCLc / USDC 0.093%",
+  "vol24": 3667178.06721582,
+  "created": "2026-10-22T09:49:23Z",
+  "n": 1005
+ },
+ "HOODc": {
+  "pool": "0x25b45ff27bd03dafa0c0bf458762ffd0911fa9de",
+  "name": "HOODc / USDC 0.02%",
+  "vol24": 2397890.13071134,
+  "created": "2026-11-11T09:42:13Z",
+  "n": 432
+ },
+ "TTWOc": {
+  "pool": "0x18907cae5a9c7b45f85c5d2e1f7508c27c134f83",
+  "name": "TTWOc / USDC 0.05%",
+  "vol24": 1947012.0902615,
+  "created": "2026-10-22T02:58:49Z",
+  "n": 795
+ },
+ "HIMSc": {
+  "pool": "0x41d7793faa4ca181b6f021423ff3f9015c00b2ff",
+  "name": "HIMSc / USDC 0.05%",
+  "vol24": 1791496.56967412,
+  "created": "2026-10-22T03:30:22Z",
+  "n": 973
+ },
+ "NFLXc": {
+  "pool": "0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
+  "name": "NFLXc / USDC 0.11%",
+  "vol24": 1659816.59063198,
+  "created": "2026-10-22T03:04:19Z",
+  "n": 996
+ },
+ "INTCc": {
+  "pool": "0x3d384288fa79b51de882b06b617ab7989ccad4f3",
+  "name": "INTCc / USDC 0.097%",
+  "vol24": 1464367.98301045,
+  "created": "2026-10-25T19:34:59Z",
+  "n": 707
+ },
+ "PLTRc": {
+  "pool": "0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
+  "name": "PLTRc / USDC 0.11%",
+  "vol24": 1415779.19905285,
+  "created": "2026-10-22T02:54:21Z",
+  "n": 1025
+ },
+ "CRCLc": {
+  "pool": "0x294666ad6a415e8c33af801225c04079bb4f1133",
+  "name": "CRCLc / USDC 0.05%",
+  "vol24": 373076.997738702,
+  "created": "2026-10-26T21:00:34Z",
+  "n": 625
+ },
+ "AVGOc": {
+  "pool": "0x086a1447d0851f0aea9d09d6c547fec8e97be413",
+  "name": "AVGOc / USDC 0.145%",
+  "vol24": 353061.664029567,
+  "created": "2026-10-22T03:29:43Z",
+  "n": 967
+ },
+ "SKHYc": {
+  "pool": "0xebc746a47ebb274de1dbdc9a465e6c5c2301c5da",
+  "name": "SKHYc / USDC 0.147%",
+  "vol24": 280088.349820146,
+  "created": "2026-10-22T03:14:35Z",
+  "n": 1007
+ },
+ "BEc": {
+  "pool": "0xde2bfe5409ad9e825cdb3562a06edafb9d753dfc",
+  "name": "BEc / USDC 0.079%",
+  "vol24": 102369.720531823,
+  "created": "2026-10-22T06:21:15Z",
+  "n": 775
+ },
+ "MRVLc": {
+  "pool": "0x611ab290422d534d9595b01e648911fefa963137",
+  "name": "MRVLc / USDC 0.05%",
+  "vol24": 98873.793681826,
+  "created": "2026-10-22T02:59:34Z",
+  "n": 777
+ },
+ "LLYc": {
+  "pool": "0x2b7ee4623ec6afbc1e587b2668c0ed8f3ff44949",
+  "name": "LLYc / USDC 0.05%",
+  "vol24": 92065.3694827198,
+  "created": "2026-10-22T08:53:01Z",
+  "n": 854
+ },
+ "MRNAc": {
+  "pool": "0x4ae3780242f43ef63c471fb8c2e9d30ec5fd5821",
+  "name": "MRNAc / USDC 0.05%",
+  "vol24": 65755.4711950656,
+  "created": "2026-10-22T02:59:14Z",
+  "n": 750
+ },
+ "MCDc": {
+  "pool": "0x743f16ee460ab7401321e7f35c3fd187eff7d711",
+  "name": "MCDc / USDC 0.019%",
+  "vol24": 63685.4005195556,
+  "created": "2026-10-25T19:34:53Z",
+  "n": 272
+ },
+ "ARMc": {
+  "pool": "0x9a0f4fd0766ccdb792ba58fe631aa7720097623c",
+  "name": "ARMc / USDC",
+  "vol24": 18984.8252294081,
+  "created": "2026-10-09T19:13:01Z",
+  "n": 375
+ },
+ "LITEc": {
+  "pool": "0x16b8228cd097865d8f5a534b95e42e17d84551b0",
+  "name": "litec / USDC 0.05%",
+  "vol24": 10972.0391208254,
+  "created": "2026-10-26T23:06:32Z",
+  "n": 519
+ }
+}

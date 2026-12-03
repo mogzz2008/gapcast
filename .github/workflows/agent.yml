@@ -1,0 +1,35 @@
+name: gapcast-agent
+on:
+  schedule:
+    - cron: "*/20 * * * *"        # every 20 min, around the clock, weekends included
+    - cron: "50 13,14 * * 1-5"    # extra runs ~8:50-9:50 AM ET so the pre-open call is fresh and grading is quick
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["agent/**", "tests/**"]
+permissions:
+  contents: write
+concurrency:
+  group: gapcast-agent
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pytest
+      - name: unit tests
+        run: python -m pytest -q tests
+      - name: agent tick
+        run: python -m agent.run
+      - name: commit forecast + data
+        run: |
+          git config user.name "gapcast-agent"
+          git config user.email "gapcast-agent@users.noreply.github.com"
+          git add docs/data docs/briefs
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -q -m "tick $(TZ=America/New_York date '+%Y-%m-%d %H:%M ET')"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done

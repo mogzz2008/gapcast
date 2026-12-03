@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gapcast · the 24/7 Base tape that calls the NYSE open</title>
+<meta name="description" content="An agent that reads Coinbase tokenized stocks trading 24/7 on Base and forecasts how each stock opens on the NYSE, then grades itself in public.">
+<meta property="og:title" content="Gapcast: the stock market closes. Base doesn't.">
+<meta property="og:description" content="Implied NYSE opening gaps from the 24/7 Base DEX tape, with a public, git-timestamped track record.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230052ff'/%3E%3Cpath d='M7 19h6l3-8 3 12 3-6h3' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="tape" aria-hidden="true"><div class="tape-inner" id="tape"></div></div>
+<header class="top">
+  <a class="brand" href="#"><svg viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="16" r="15" fill="#0052ff"/><path d="M7 19h6l3-8 3 12 3-6h3" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>gapcast</span></a>
+  <div class="status"><span class="dot" id="phaseDot"></span><span id="phaseText">Loading…</span></div>
+  <nav><a href="#board">Board</a><a href="#proof">Proof</a><a href="#ledger">Ledger</a><a href="#flows">Flows</a><a href="#agents">For agents</a></nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker">Agentic Stock Finance · Base</p>
+    <h1>The stock market closes.<br><span class="grad">Base doesn't.</span></h1>
+    <p class="lede">Coinbase tokenized stocks trade 24/7 on Base. <b>Gapcast</b> is an agent that reads that tape all night and all weekend, calls how every stock will <b>open on the NYSE</b>, commits the call to git before the bell, and grades itself after it.</p>
+    <div class="cta"><a class="btn primary" href="#board">See tomorrow's open</a><a class="btn" href="#proof">Does it work?</a><button class="btn ghost" id="listenBtn" type="button">▶ Hear the brief</button></div>
+  </div>
+  <div class="hero-card" id="heroCard">
+    <div class="hc-label" id="hcLabel">Implied market open</div>
+    <div class="hc-big" id="hcBig">—</div>
+    <div class="hc-sub" id="hcSub">volume-weighted across the Base tape</div>
+    <div class="countdown" id="countdown"></div>
+    <div class="hc-stats">
+      <div><b id="sVol">—</b><span>Base DEX volume, 24h</span></div>
+      <div><b id="sHit">—</b><span>direction right, backtest</span></div>
+      <div><b id="sR2">—</b><span>of opening gaps explained</span></div>
+    </div>
+    <div class="block">Base block <span id="block" class="mono">—</span> <span class="blink">●</span></div>
+  </div>
+</section>
+
+<section id="board" class="panel">
+  <div class="panel-head">
+    <div><h2>Implied open board</h2><p class="muted" id="boardNote">How far each stock has moved on Base since the last NYSE close, and what that implies for the next open.</p></div>
+    <div class="seg" role="tablist"><button class="on" data-sort="vol">Most traded</button><button data-sort="up">Gap up</button><button data-sort="down">Gap down</button></div>
+  </div>
+  <div class="board" id="boardRows"></div>
+  <div class="detail" id="detail" hidden></div>
+</section>
+
+<section id="proof" class="panel">
+  <div class="panel-head"><div><h2>Does the tape actually know?</h2><p class="muted" id="proofNote"></p></div></div>
+  <div class="proof-grid">
+    <div class="card"><h3>Base forecast vs. real NYSE open</h3><canvas id="scatter" width="640" height="460"></canvas><div class="legend"><span><i class="lg on"></i>overnight</span><span><i class="lg wk"></i>weekend / holiday</span></div></div>
+    <div class="stack">
+      <div class="stat-grid" id="statGrid"></div>
+      <div class="card"><h3>How early does Base know?</h3><canvas id="lead" width="640" height="250"></canvas><p class="muted small" id="leadNote"></p></div>
+    </div>
+  </div>
+  <div class="honest card" id="honest"></div>
+</section>
+
+<section id="ledger" class="panel">
+  <div class="panel-head"><div><h2>Public ledger</h2><p class="muted">Every pre-market forecast is written to <span class="mono">docs/data/forecasts/</span> and committed by the agent before 9:30 AM ET. Git history is the timestamp. After the bell, the agent grades it against the real opening print.</p></div></div>
+  <div class="ledger" id="ledgerBox"></div>
+</section>
+
+<section id="flows" class="panel two">
+  <div class="card"><h3>Onchain creations &amp; redemptions</h3><p class="muted small">Net change in token supply (minted minus redeemed) read from the Coinbase Tokenized Stocks registry, valued at the Base price.</p><div id="flowBox"></div></div>
+  <div class="card"><h3>Chainlink NAV on Base vs. DEX price</h3><p class="muted small">NAV feeds read straight from Base mainnet (<span class="mono">latestRoundData</span>). Positive = the pool trades above the oracle.</p><div id="navBox"></div></div>
+</section>
+
+<section class="panel brief-panel">
+  <div class="card brief"><div class="brief-head"><h3>The agent's brief</h3><span class="muted small" id="briefTime"></span></div><div id="briefBox"></div></div>
+</section>
+
+<section id="agents" class="panel">
+  <div class="panel-head"><div><h2>For agents</h2><p class="muted">Gapcast is built to be read by other agents. No key, no rate limit, CORS-open JSON on GitHub Pages, refreshed every 30 minutes by GitHub Actions.</p></div></div>
+  <div class="api">
+    <div class="ep"><span class="m">GET</span><a class="mono" href="data/latest.json">/data/latest.json</a><span>every stock: Base price, close anchor, implied gap and open, band, confidence, NAV premium, 72h tape</span></div>
+    <div class="ep"><span class="m">GET</span><a class="mono" href="data/forecasts/index.json">/data/forecasts/<a class="mono" href="data/forecasts/">/data/forecasts/&lt;date&gt;.json</a>lt;date<a class="mono" href="data/forecasts/">/data/forecasts/&lt;date&gt;.json</a>gt;.json</a><span>the frozen pre-market call for each NYSE session</span></div>
+    <div class="ep"><span class="m">GET</span><a class="mono" href="data/ledger.json">/data/ledger.json</a><span>graded calls: forecast vs. real open</span></div>
+    <div class="ep"><span class="m">GET</span><a class="mono" href="data/backtest.json">/data/backtest.json</a><span>700-open backtest, lead-time curve, pre-market comparison</span></div>
+    <div class="ep"><span class="m">GET</span><a class="mono" href="briefs/latest.md">/briefs/latest.md</a><span>plain-English brief</span></div>
+    <div class="ep"><span class="m">GET</span><a class="mono" href="llms.txt">/llms.txt</a><span>how an LLM agent should use all of this</span></div>
+  </div>
+  <pre class="code mono" id="curlBox">curl -s https://mogzz2008.github.io/gapcast/data/latest.json | jq '.rows[] | {ticker, implied_gap, confidence}'</pre>
+</section>
+</main>
+
+<footer>
+  <p><b>Research only.</b> Gapcast does not trade, custody, route orders, or link to any place to buy. Coinbase tokenized stocks are available only to eligible persons outside the United States. Nothing here is investment advice.</p>
+  <p class="muted small">Data: Coinbase Tokenized Stocks API · Chainlink NAV feeds on Base · GeckoTerminal (Base DEX pools) · Yahoo Finance (NYSE prints). Open source, MIT. <a href="https://github.com/mogzz2008/gapcast">github.com/mogzz2008/gapcast</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

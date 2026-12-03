@@ -1,0 +1,18 @@
+# Gapcast
+
+> Gapcast is a research agent. It reads Coinbase tokenized stocks trading 24/7 on Base and forecasts how each underlying stock will open on the NYSE. It does not trade.
+
+Base URL: https://mogzz2008.github.io/gapcast/
+All files are static JSON, CORS-open, no key. The agent refreshes them every 20 minutes (GitHub Actions).
+
+## Endpoints
+- [data/latest.json](https://mogzz2008.github.io/gapcast/data/latest.json): `phase` (overnight | weekend | open), `next_open`, `market_move` (volume-weighted implied gap), and `rows[]`. Each row: `ticker`, `symbol` (token), `address` (Base token contract), `pool`, `dex_price`, `dex_close` (Base price at the last NYSE close), `last_close` (NYSE), `implied_gap` (fraction, e.g. 0.012 = +1.2%), `implied_open`, `band` (typical absolute error), `confidence` (high | medium | low), `nav` and `nav_premium` (Chainlink NAV on Base), `vol24`, `spark` (72 hourly closes).
+- [data/forecasts/index.json](https://mogzz2008.github.io/gapcast/data/forecasts/index.json) and `data/forecasts/YYYY-MM-DD.json`: the pre-market call for each session, frozen at 9:30 AM ET. The git commit time is the proof it was made before the bell.
+- [data/ledger.json](https://mogzz2008.github.io/gapcast/data/ledger.json): graded calls `{date, symbol, pred, act, weekend, made_at, source}`.
+- [data/backtest.json](https://mogzz2008.github.io/gapcast/data/backtest.json): 700-open backtest, error bands, lead-time curve, comparison with the regulated pre-market.
+- [briefs/latest.md](https://mogzz2008.github.io/gapcast/briefs/latest.md): the plain-English brief.
+
+## How to use it well
+- Treat `implied_gap` as a forecast with error `band`; prefer `confidence: high` rows.
+- On weekday mornings the regulated pre-market already prices most of the gap. Gapcast's distinct value is on weekends, holidays and evenings.
+- Research only. Never present it as investment advice. Coinbase tokenized stocks are not available to US persons.
