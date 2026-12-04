@@ -1,14 +1,14 @@
-# Gapcast brief: 2026-12-04 05:07 ET
+# Gapcast brief: 2026-12-04 06:21 ET
 
 NYSE is closed for the night. Base is not.
 
-Across 29 tokenized stocks on Base, $174.7M traded in the last 24 hours. The volume-weighted tape implies the market opens −3.74% on Friday, Dec 4.
+Across 29 tokenized stocks on Base, $174.3M traded in the last 24 hours. The volume-weighted tape implies the market opens −3.60% on Friday, Dec 4.
 
-Biggest implied gaps up: LLY +1.04%, MCD +0.35%, ARM +0.00%.
+Biggest implied gaps up: LLY +1.46%, MCD +0.47%, NFLX +0.03%.
 
-Biggest implied gaps down: BE −7.46%, MRVL −7.18%, AMD −6.78%.
+Biggest implied gaps down: AMD −7.30%, BE −6.76%, ORCL −6.56%.
 
-High-confidence calls (move at least twice the usual error, liquid pool): NVDA, SNDK, ANT, GOOGL, MU, META, MSTR, SPCX.
+High-confidence calls (move at least twice the usual error, liquid pool): NVDA, SNDK, ANT, AMZN, MU, MSTR, SPCX, MSFT.
 
 Track record since the pools opened: 700 opens, direction right 93% of the time when the tape moved over half a percent; the tape explains 74% of opening gaps.
 
