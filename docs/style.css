@@ -77,3 +77,5 @@ footer{max-width:1240px;margin:30px auto 0;padding:28px;border-top:1px solid #ff
 @media (max-width:900px){.hero,.proof-grid,.two{grid-template-columns:1fr}h1{font-size:44px}.hc-big{font-size:64px}nav{display:none}.lrow,.ep{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 html.video{scrollbar-width:none}html.video::-webkit-scrollbar{display:none}
+
+.settled .tile{animation:none}

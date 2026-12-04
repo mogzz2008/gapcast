@@ -74,6 +74,7 @@ function board() {
     <div class="t-foot"><span>±${(r.band * 100).toFixed(1)}% · ${money(r.vol24)} 24h</span><span class="chip ${r.confidence}">${r.confidence}</span></div>
   </div>`).join('');
   document.querySelectorAll('.tile').forEach(t => t.onclick = () => select(t.dataset.sym));
+  setTimeout(() => $('#boardRows').classList.add('settled'), 1500);  // entrance animation only on first paint; re-sorts swap in place
 }
 document.addEventListener('click', e => { const b = e.target.closest('.seg button'); if (!b) return; document.querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x === b)); G.sort = b.dataset.sort; board(); });
 
