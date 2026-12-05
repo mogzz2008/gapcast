@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T19:41:48-05:00",
+ "generated_at": "2026-12-04T21:30:34-05:00",
  "lines": [
   "NYSE is closed until Monday, Dec 7. Base never closed.",
-  "Across 28 tokenized stocks on Base, $177.1M traded in the last 24 hours. The volume-weighted tape implies the market opens \u22121.39% on Monday, Dec 7.",
-  "Biggest implied gaps up: MCD +0.84%, NFLX +0.46%, AAPL +0.45%.",
-  "Biggest implied gaps down: MSTR \u22123.23%, NVDA \u22122.93%, SNDK \u22122.84%.",
-  "High-confidence calls (move at least twice the usual error, liquid pool): NVDA, SNDK, MSTR.",
+  "Across 28 tokenized stocks on Base, $172.8M traded in the last 24 hours. The volume-weighted tape implies the market opens \u22121.05% on Monday, Dec 7.",
+  "Biggest implied gaps up: ANT +1.61%, AAPL +0.68%, LLY +0.58%.",
+  "Biggest implied gaps down: MSTR \u22126.56%, NVDA \u22123.08%, CRCL \u22122.99%.",
+  "High-confidence calls (move at least twice the usual error, liquid pool): NVDA, MSTR, CRCL.",
   "Last graded open (Friday, Dec 4): called the direction on 22 of 24 clear calls, typical miss 0.94% versus 2.84% for 'no change'.",
   "Track record since the pools opened: 700 opens, direction right 93% of the time when the tape moved over half a percent; the tape explains 74% of opening gaps.",
-  "Onchain flows: net $1.9M of tokenized stock minted minus redeemed since 18:00 ET; largest: 4,907.36 NVDAc created.",
+  "Onchain flows: net $1.7M of tokenized stock minted minus redeemed since 20:00 ET; largest: 4,670.49 NVDAc created.",
   "Research only. Not investment advice. Coinbase tokenized stocks are not available to US persons."
  ]
 }
