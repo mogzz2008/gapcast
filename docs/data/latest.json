@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T01:00:25-05:00",
+ "generated_at": "2026-12-05T02:40:43-05:00",
  "phase": "weekend",
  "last_session": "2026-12-04",
  "next_open": "2026-12-07",
  "next_open_at": "2026-12-07T09:30:00-05:00",
- "market_move": -0.009397695930430723,
- "dex_volume_24h": 164337746.51,
+ "market_move": -0.003654803087195563,
+ "dex_volume_24h": 161497581.06,
  "tokens_listed": 478,
  "tokens_live": 236,
  "rows": [
@@ -15,16 +15,16 @@
    "name": "NVIDIA Corporation",
    "address": "0xb20000000000000000000078ee7ce2fE4908108C",
    "pool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
-   "pool_name": "NVDAc / USDC 0.089%",
-   "dex_price": 133.813204159164,
-   "vol24": 27657007.19,
-   "reserve": 2328930.29,
+   "pool_name": "NVDAc / USDC 0.233%",
+   "dex_price": 134.595298792365,
+   "vol24": 27215137.14,
+   "reserve": 2391942.18,
    "tx24": {
-    "buys": 10985,
-    "sells": 10955,
-    "buyers": 1911,
-    "sellers": 1911,
-    "unique_traders": 2830
+    "buys": 10788,
+    "sells": 10630,
+    "buyers": 1901,
+    "sellers": 1923,
+    "unique_traders": 2841
    },
    "multiplier": 1.0005379395763694,
    "supply": 79904.11706068,
@@ -32,16 +32,8 @@
    "first_mint": "2026-08-12T12:40:59Z",
    "nav": 134.07948788,
    "nav_updated": 1796425308,
-   "nav_premium": -0.0019860138567526775,
+   "nav_premium": 0.003847053121404098,
    "spark": [
-    [
-     1796191200,
-     153.144482
-    ],
-    [
-     1796194800,
-     153.194007
-    ],
     [
      1796198400,
      153.998472
@@ -320,16 +312,24 @@
     ],
     [
      1796446800,
-     133.908562
+     133.263472
+    ],
+    [
+     1796450400,
+     133.916957
+    ],
+    [
+     1796454000,
+     133.895637
     ]
    ],
    "dex_close": 138.37210994186998,
    "last_close": 138.80999755859375,
    "today_open": null,
-   "implied_gap": -0.03294671003153138,
+   "implied_gap": -0.027294598247375124,
    "band": 0.01186,
    "confidence": "high",
-   "implied_open": 134.23666481955317
+   "implied_open": 135.02123444251282
   },
   {
    "symbol": "SNDKc",
@@ -337,16 +337,16 @@
    "name": "Sandisk Corporation",
    "address": "0xb200000000000000000000397293Cb8cda9a10c5",
    "pool": "0x2836e062a3fe75943a7f4a552e2365b98e414e75",
-   "pool_name": "SNDKc / USDC 0.125%",
-   "dex_price": 808.730776289644,
-   "vol24": 22058283.56,
-   "reserve": 1143924.17,
+   "pool_name": "SNDKc / USDC 0.359%",
+   "dex_price": 815.59596690223,
+   "vol24": 21623523.69,
+   "reserve": 1173666.76,
    "tx24": {
-    "buys": 15453,
-    "sells": 16081,
-    "buyers": 643,
-    "sellers": 695,
-    "unique_traders": 892
+    "buys": 14955,
+    "sells": 15442,
+    "buyers": 641,
+    "sellers": 680,
+    "unique_traders": 875
    },
    "multiplier": 8,
    "supply": 2292.53853669,
@@ -354,16 +354,8 @@
    "first_mint": "2026-09-03T18:13:27Z",
    "nav": 789.96,
    "nav_updated": 1796429924,
-   "nav_premium": 0.02376167943901475,
+   "nav_premium": 0.03245223416657805,
    "spark": [
-    [
-     1796191200,
-     709.308661
-    ],
-    [
-     1796194800,
-     712.276914
-    ],
     [
      1796198400,
      714.44044
@@ -642,16 +634,24 @@
     ],
     [
      1796446800,
-     806.036076
+     805.310525
+    ],
+    [
+     1796450400,
+     810.581179
+    ],
+    [
+     1796454000,
+     810.771909
     ]
    ],
    "dex_close": 815.8897619554059,
    "last_close": 102.45999908447266,
    "today_open": null,
-   "implied_gap": -0.008774452137509714,
+   "implied_gap": -0.00036009160413019714,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 101.56096872649667
+   "implied_open": 102.42310409904314
   },
   {
    "symbol": "ANTc",
@@ -660,15 +660,15 @@
    "address": "0xb20000000000000000000016e38FD364d271Ba28",
    "pool": "0x599c4225fe90214795a0be228d20d7680f8ced15",
    "pool_name": "ANTc / USDC 0.05%",
-   "dex_price": 126.902668052924,
-   "vol24": 19593623.84,
-   "reserve": 880684.67,
+   "dex_price": 127.213307373094,
+   "vol24": 19167883.29,
+   "reserve": 892851.8,
    "tx24": {
-    "buys": 12543,
-    "sells": 12784,
-    "buyers": 1451,
-    "sellers": 1432,
-    "unique_traders": 1953
+    "buys": 11967,
+    "sells": 12318,
+    "buyers": 1430,
+    "sellers": 1431,
+    "unique_traders": 1941
    },
    "multiplier": 1,
    "supply": 11885.07210164,
@@ -676,16 +676,8 @@
    "first_mint": "2026-11-19T16:52:08Z",
    "nav": 125.32,
    "nav_updated": 1796431627,
-   "nav_premium": 0.01262901414717521,
+   "nav_premium": 0.015107783060118063,
    "spark": [
-    [
-     1796191200,
-     107.134293
-    ],
-    [
-     1796194800,
-     107.468428
-    ],
     [
      1796198400,
      107.669208
@@ -964,16 +956,24 @@
     ],
     [
      1796446800,
-     126.484622
+     126.295512
+    ],
+    [
+     1796450400,
+     126.644631
+    ],
+    [
+     1796454000,
+     127.495348
     ]
    ],
    "dex_close": 125.37877850237298,
    "last_close": 126.0,
    "today_open": null,
-   "implied_gap": 0.0121542861459778,
+   "implied_gap": 0.014631892993647977,
    "band": 0.01186,
    "confidence": "medium",
-   "implied_open": 127.5314400543932
+   "implied_open": 127.84361851719964
   },
   {
    "symbol": "GOOGLc",
@@ -982,15 +982,15 @@
    "address": "0xb2000000000000000000002D0BA3164cc74f58B7",
    "pool": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
    "pool_name": "GOOGLc / USDC 0.015%",
-   "dex_price": 283.199446238676,
-   "vol24": 13588055.64,
-   "reserve": 1841130.55,
+   "dex_price": 284.0305454399,
+   "vol24": 13543651.98,
+   "reserve": 1843421.83,
    "tx24": {
-    "buys": 5724,
-    "sells": 6590,
-    "buyers": 1311,
-    "sellers": 1565,
-    "unique_traders": 2212
+    "buys": 5557,
+    "sells": 6401,
+    "buyers": 1289,
+    "sellers": 1573,
+    "unique_traders": 2197
    },
    "multiplier": 1.0003771186767842,
    "supply": 37631.15785438,
@@ -998,12 +998,8 @@
    "first_mint": "2026-08-12T12:55:49Z",
    "nav": 282.31642666,
    "nav_updated": 1796425685,
-   "nav_premium": 0.0031277654974692926,
+   "nav_premium": 0.00607162254134197,
    "spark": [
-    [
-     1796194800,
-     294.747079
-    ],
     [
      1796198400,
      296.426362
@@ -1286,16 +1282,20 @@
     ],
     [
      1796450400,
-     281.771577
+     283.058565
+    ],
+    [
+     1796454000,
+     282.28035
     ]
    ],
    "dex_close": 283.98464811529396,
    "last_close": 285.3900146484375,
    "today_open": null,
-   "implied_gap": -0.0027649448018725042,
+   "implied_gap": 0.0001616190343760593,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 284.600927010929
+   "implied_open": 285.43613910702555
   },
   {
    "symbol": "AMZNc",
@@ -1303,16 +1303,16 @@
    "name": "Amazon.com Inc.",
    "address": "0xb200000000000000000000d9192b6B456483C2E8",
    "pool": "0x532e0f46d1e528507fc9454d5847c231f23bddf6",
-   "pool_name": "AMZNc / USDC 0.234%",
-   "dex_price": 252.418610808865,
-   "vol24": 11713591.3,
-   "reserve": 1381526.72,
+   "pool_name": "AMZNc / USDC 0.218%",
+   "dex_price": 253.876979578176,
+   "vol24": 11527969.2,
+   "reserve": 1458884.79,
    "tx24": {
-    "buys": 3845,
-    "sells": 3937,
-    "buyers": 610,
-    "sellers": 587,
-    "unique_traders": 769
+    "buys": 3754,
+    "sells": 3740,
+    "buyers": 606,
+    "sellers": 573,
+    "unique_traders": 755
    },
    "multiplier": 1,
    "supply": 10193.50295316,
@@ -1320,16 +1320,8 @@
    "first_mint": "2026-09-03T18:06:13Z",
    "nav": 252.44,
    "nav_updated": 1796429480,
-   "nav_premium": -8.472980167562039e-05,
+   "nav_premium": 0.005692360870606761,
    "spark": [
-    [
-     1796191200,
-     260.476411
-    ],
-    [
-     1796194800,
-     260.747397
-    ],
     [
      1796198400,
      262.664447
@@ -1608,16 +1600,24 @@
     ],
     [
      1796446800,
-     252.181654
+     251.841992
+    ],
+    [
+     1796450400,
+     252.631841
+    ],
+    [
+     1796454000,
+     252.524906
     ]
    ],
    "dex_close": 253.215151485549,
    "last_close": 254.52000427246094,
    "today_open": null,
-   "implied_gap": -0.0031457070084902616,
+   "implied_gap": 0.0026136986224727377,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 253.7193589112201
+   "implied_open": 255.18524285701963
   },
   {
    "symbol": "METAc",
@@ -1625,15 +1625,15 @@
    "name": "Meta Platforms Inc.",
    "address": "0xb2000000000000000000008bC8786B856E61707C",
    "pool": "0xd072410fa13d242e1d53721bcf7af02e3455dc96",
-   "pool_name": "METAc / USDC 0.163%",
-   "dex_price": 620.164888612347,
-   "vol24": 10669438.73,
-   "reserve": 1171655.69,
+   "pool_name": "METAc / USDC 0.194%",
+   "dex_price": 623.544971252478,
+   "vol24": 10577988.42,
+   "reserve": 1200664.11,
    "tx24": {
-    "buys": 4465,
-    "sells": 4948,
-    "buyers": 726,
-    "sellers": 784,
+    "buys": 4371,
+    "sells": 4770,
+    "buyers": 729,
+    "sellers": 780,
     "unique_traders": 1047
    },
    "multiplier": 1.0003137922895982,
@@ -1642,16 +1642,8 @@
    "first_mint": "2026-08-12T12:52:33Z",
    "nav": 617.80980313,
    "nav_updated": 1796429796,
-   "nav_premium": 0.003811991118327196,
+   "nav_premium": 0.009283064291667253,
    "spark": [
-    [
-     1796191200,
-     639.183553
-    ],
-    [
-     1796194800,
-     641.278649
-    ],
     [
      1796198400,
      644.982471
@@ -1930,16 +1922,24 @@
     ],
     [
      1796446800,
-     619.781832
+     618.557434
+    ],
+    [
+     1796450400,
+     624.606617
+    ],
+    [
+     1796454000,
+     620.055591
     ]
    ],
    "dex_close": 622.3549311803209,
    "last_close": 625.7000122070312,
    "today_open": null,
-   "implied_gap": -0.0035189607380798904,
+   "implied_gap": 0.0019121565726170076,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 623.4981984302586
+   "implied_open": 626.8964485978595
   },
   {
    "symbol": "SPCXc",
@@ -1948,15 +1948,15 @@
    "address": "0xb2000000000000000000007b9fcbd005511aCBd5",
    "pool": "0x880db7dda4407d99508574e680d067d1164b3cfe",
    "pool_name": "SPCXc / USDC 0.034%",
-   "dex_price": 131.159869039393,
-   "vol24": 8688165.19,
-   "reserve": 1033147.39,
+   "dex_price": 131.699063075888,
+   "vol24": 8838978.63,
+   "reserve": 1055530.98,
    "tx24": {
-    "buys": 6528,
-    "sells": 6977,
-    "buyers": 1023,
-    "sellers": 1012,
-    "unique_traders": 1404
+    "buys": 6293,
+    "sells": 6679,
+    "buyers": 1019,
+    "sellers": 1006,
+    "unique_traders": 1393
    },
    "multiplier": 1,
    "supply": 32509.48169209,
@@ -1964,12 +1964,8 @@
    "first_mint": "2026-09-03T18:15:37Z",
    "nav": 130.41,
    "nav_updated": 1796431892,
-   "nav_premium": 0.0057500884854917444,
+   "nav_premium": 0.00988469500719269,
    "spark": [
-    [
-     1796194800,
-     134.629817
-    ],
     [
      1796198400,
      135.508212
@@ -2252,16 +2248,20 @@
     ],
     [
      1796450400,
-     131.604806
+     131.006416
+    ],
+    [
+     1796454000,
+     131.044659
     ]
    ],
    "dex_close": 131.410958868025,
    "last_close": 132.00999450683594,
    "today_open": null,
-   "implied_gap": -0.0019107221406411412,
+   "implied_gap": 0.00219239103302149,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 131.75776008754582
+   "implied_open": 132.29941203506195
   },
   {
    "symbol": "MSTRc",
@@ -2269,16 +2269,16 @@
    "name": "Strategy Inc.",
    "address": "0xb2000000000000000000004884b426556b92883d",
    "pool": "0x66dcd42e6314b287110922ae36cb2a8bdeecc153",
-   "pool_name": "MSTRc / USDC 0.099%",
-   "dex_price": 60.0311040037403,
-   "vol24": 7906645.05,
-   "reserve": 370060.75,
+   "pool_name": "MSTRc / USDC 0.004%",
+   "dex_price": 61.1367500511049,
+   "vol24": 7797965.75,
+   "reserve": 368810.89,
    "tx24": {
-    "buys": 13990,
-    "sells": 15052,
-    "buyers": 1507,
-    "sellers": 1556,
-    "unique_traders": 2253
+    "buys": 13747,
+    "sells": 14830,
+    "buyers": 1512,
+    "sellers": 1575,
+    "unique_traders": 2268
    },
    "multiplier": 1,
    "supply": 27167.97804302,
@@ -2286,16 +2286,8 @@
    "first_mint": "2026-09-03T18:11:53Z",
    "nav": 61.105,
    "nav_updated": 1796432341,
-   "nav_premium": -0.017574601035262205,
+   "nav_premium": 0.0005195982506325247,
    "spark": [
-    [
-     1796191200,
-     82.934315
-    ],
-    [
-     1796194800,
-     83.772189
-    ],
     [
      1796198400,
      84.126417
@@ -2574,16 +2566,24 @@
     ],
     [
      1796446800,
-     60.404862
+     59.826867
+    ],
+    [
+     1796450400,
+     60.653069
+    ],
+    [
+     1796454000,
+     60.706726
     ]
    ],
    "dex_close": 64.06118155140749,
    "last_close": 64.4000015258789,
    "today_open": null,
-   "implied_gap": -0.06290982229906494,
+   "implied_gap": -0.04565060196330917,
    "band": 0.01186,
    "confidence": "high",
-   "implied_open": 60.34860887382635
+   "implied_open": 61.460102689784506
   },
   {
    "symbol": "MUc",
@@ -2592,29 +2592,21 @@
    "address": "0xb200000000000000000000Fd2f87532B90095211",
    "pool": "0x41e21950362b1014bc629252ecfff8fca5f1646c",
    "pool_name": "MUc / USDC 0.025%",
-   "dex_price": 723.0710302517,
-   "vol24": 7603770.94,
-   "reserve": 561676.63,
+   "dex_price": 728.405010669701,
+   "vol24": 7446020.78,
+   "reserve": 572937.63,
    "tx24": {
-    "buys": 9998,
-    "sells": 11828,
-    "buyers": 609,
-    "sellers": 609,
-    "unique_traders": 752
+    "buys": 9530,
+    "sells": 11160,
+    "buyers": 613,
+    "sellers": 608,
+    "unique_traders": 754
    },
    "multiplier": 1.0001006811764792,
    "supply": 1550.71461113,
    "icon": "https://metadata.coinbase.com/equity_icons/25fc96eaeae0e9dc2490307a8cae3d153045c29caff8b90679abea6dcfcf7d95.png",
    "first_mint": "2026-09-24T19:27:57Z",
    "spark": [
-    [
-     1796191200,
-     709.227076
-    ],
-    [
-     1796194800,
-     712.265628
-    ],
     [
      1796198400,
      714.860943
@@ -2893,16 +2885,24 @@
     ],
     [
      1796446800,
-     728.21703
+     721.518995
+    ],
+    [
+     1796450400,
+     725.608893
+    ],
+    [
+     1796454000,
+     728.609399
     ]
    ],
    "dex_close": 724.2479996037839,
    "last_close": 727.0800170898438,
    "today_open": null,
-   "implied_gap": -0.0016250916160318596,
+   "implied_gap": 0.005739761888457151,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 725.8984454498867
+   "implied_open": 731.2532832617948
   },
   {
    "symbol": "AAPLc",
@@ -2910,16 +2910,16 @@
    "name": "Apple Inc.",
    "address": "0xb200000000000000000000C2e324d24d7eEcd1fb",
    "pool": "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6",
-   "pool_name": "AAPLc / USDC 0.06%",
-   "dex_price": 346.409894112283,
-   "vol24": 6236733.74,
-   "reserve": 364943.5,
+   "pool_name": "AAPLc / USDC 0.389%",
+   "dex_price": 346.947445373179,
+   "vol24": 6023304.32,
+   "reserve": 488357.51,
    "tx24": {
-    "buys": 3296,
-    "sells": 3419,
-    "buyers": 824,
-    "sellers": 895,
-    "unique_traders": 1271
+    "buys": 3111,
+    "sells": 3414,
+    "buyers": 835,
+    "sellers": 918,
+    "unique_traders": 1302
    },
    "multiplier": 1.0005003893019802,
    "supply": 6332.00655128,
@@ -2927,16 +2927,8 @@
    "first_mint": "2026-08-12T12:54:19Z",
    "nav": 346.13313969,
    "nav_updated": 1796410151,
-   "nav_premium": 0.0007995606041386605,
+   "nav_premium": 0.0023525793684715524,
    "spark": [
-    [
-     1796191200,
-     351.073891
-    ],
-    [
-     1796194800,
-     351.68484
-    ],
     [
      1796198400,
      353.592266
@@ -3215,16 +3207,24 @@
     ],
     [
      1796446800,
-     345.71615
+     344.808591
+    ],
+    [
+     1796450400,
+     344.968151
+    ],
+    [
+     1796454000,
+     345.156956
     ]
    ],
    "dex_close": 344.29065556059,
    "last_close": 345.8699951171875,
    "today_open": null,
-   "implied_gap": 0.006155376329463058,
+   "implied_gap": 0.007716706130937778,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 347.99895509820334
+   "implied_open": 348.5389722290157
   },
   {
    "symbol": "TSLAc",
@@ -3233,15 +3233,15 @@
    "address": "0xb2000000000000000000001e800a7f5189430cD0",
    "pool": "0x7a33000372f3f028f074182ccb9d16cbeefbf920",
    "pool_name": "TSLAc / USDC 0.027%",
-   "dex_price": 408.441703528499,
-   "vol24": 5129294.75,
-   "reserve": 111854.55,
+   "dex_price": 409.894710072586,
+   "vol24": 5052133.03,
+   "reserve": 161520.31,
    "tx24": {
-    "buys": 4313,
-    "sells": 4840,
-    "buyers": 600,
-    "sellers": 622,
-    "unique_traders": 790
+    "buys": 4142,
+    "sells": 4608,
+    "buyers": 595,
+    "sellers": 618,
+    "unique_traders": 788
    },
    "multiplier": 1,
    "supply": 6108.29066844,
@@ -3249,16 +3249,8 @@
    "first_mint": "2026-09-03T18:16:27Z",
    "nav": 405.884,
    "nav_updated": 1796425836,
-   "nav_premium": 0.006301562831988905,
+   "nav_premium": 0.009881419500610944,
    "spark": [
-    [
-     1796191200,
-     416.365425
-    ],
-    [
-     1796194800,
-     417.570644
-    ],
     [
      1796198400,
      420.160271
@@ -3537,16 +3529,24 @@
     ],
     [
      1796446800,
-     406.291257
+     406.467501
+    ],
+    [
+     1796450400,
+     408.423685
+    ],
+    [
+     1796454000,
+     407.547803
     ]
    ],
    "dex_close": 408.33755120705496,
    "last_close": 410.6499938964844,
    "today_open": null,
-   "implied_gap": 0.00025506427497590245,
+   "implied_gap": 0.003813410892356206,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 410.7547360394464
+   "implied_open": 412.21597105615524
   },
   {
    "symbol": "MSFTc",
@@ -3554,16 +3554,16 @@
    "name": "Microsoft Corporation",
    "address": "0xB200000000000000000000Ab99cFa739E253872B",
    "pool": "0x2740c0faab738f6e346e545fde02aef9b1a01ee7",
-   "pool_name": "MSFTc / USDC 0.538%",
-   "dex_price": 447.130179890836,
-   "vol24": 4496258.76,
-   "reserve": 200453.16,
+   "pool_name": "MSFTc / USDC 0.486%",
+   "dex_price": 449.882780351974,
+   "vol24": 4325765.31,
+   "reserve": 214776.94,
    "tx24": {
-    "buys": 3260,
-    "sells": 3469,
-    "buyers": 502,
-    "sellers": 498,
-    "unique_traders": 614
+    "buys": 3130,
+    "sells": 3325,
+    "buyers": 495,
+    "sellers": 492,
+    "unique_traders": 608
    },
    "multiplier": 1,
    "supply": 2868.50039365,
@@ -3571,16 +3571,8 @@
    "first_mint": "2026-09-03T18:11:07Z",
    "nav": 447.855,
    "nav_updated": 1796428384,
-   "nav_premium": -0.0016184258502506266,
+   "nav_premium": 0.004527760886836152,
    "spark": [
-    [
-     1796191200,
-     473.68153
-    ],
-    [
-     1796194800,
-     475.097897
-    ],
     [
      1796198400,
      477.862861
@@ -3859,16 +3851,24 @@
     ],
     [
      1796446800,
-     446.967889
+     446.346308
+    ],
+    [
+     1796450400,
+     450.227987
+    ],
+    [
+     1796454000,
+     446.681374
     ]
    ],
    "dex_close": 447.69175460638496,
    "last_close": 450.0,
    "today_open": null,
-   "implied_gap": -0.0012543780620724032,
+   "implied_gap": 0.004894049807808942,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 449.43552987206743
+   "implied_open": 452.202322413514
   },
   {
    "symbol": "AMDc",
@@ -3877,29 +3877,21 @@
    "address": "0xB2000000000000000000000d8Ce462E99ee7A47B",
    "pool": "0x138cb591c4a7d854d796e1906af8228d84cb7642",
    "pool_name": "AMDc / USDC 0.05%",
-   "dex_price": 448.704347276165,
-   "vol24": 4163763.32,
-   "reserve": 131735.33,
+   "dex_price": 451.274789297064,
+   "vol24": 3965841.36,
+   "reserve": 145187.68,
    "tx24": {
-    "buys": 5984,
-    "sells": 6463,
-    "buyers": 529,
-    "sellers": 505,
-    "unique_traders": 631
+    "buys": 5587,
+    "sells": 5911,
+    "buyers": 526,
+    "sellers": 501,
+    "unique_traders": 624
    },
    "multiplier": 1,
    "supply": 1181.92668735,
    "icon": "https://metadata.coinbase.com/equity_icons/15a01962474463e33042583faa6ddaa2ca493101d56d49337b8f7530ecf10a50.png",
    "first_mint": "2026-09-28T13:52:51Z",
    "spark": [
-    [
-     1796191200,
-     446.288524
-    ],
-    [
-     1796194800,
-     445.853804
-    ],
     [
      1796198400,
      448.25826
@@ -4178,16 +4170,24 @@
     ],
     [
      1796446800,
-     448.704347
+     446.605654
+    ],
+    [
+     1796450400,
+     451.686995
+    ],
+    [
+     1796454000,
+     450.847453
     ]
    ],
    "dex_close": 448.48342842995197,
    "last_close": 451.1400146484375,
    "today_open": null,
-   "implied_gap": 0.0004925908789683575,
+   "implied_gap": 0.006224000019095399,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 451.362242104791
+   "implied_open": 453.94791010822405
   },
   {
    "symbol": "ORCLc",
@@ -4195,26 +4195,22 @@
    "name": "Oracle Corporation",
    "address": "0xb200000000000000000000347AFbA223D7B6b63C",
    "pool": "0x62b5452e80e50b047dcf6dd3fb6a1d266c678eb5",
-   "pool_name": "ORCLc / USDC 0.092%",
-   "dex_price": 97.1284672386804,
-   "vol24": 3717212.16,
-   "reserve": 77147.92,
+   "pool_name": "ORCLc / USDC 0.073%",
+   "dex_price": 97.6825390887607,
+   "vol24": 3629189.93,
+   "reserve": 85705.37,
    "tx24": {
-    "buys": 4688,
-    "sells": 4801,
-    "buyers": 480,
-    "sellers": 457,
-    "unique_traders": 551
+    "buys": 4547,
+    "sells": 4583,
+    "buyers": 477,
+    "sellers": 454,
+    "unique_traders": 545
    },
    "multiplier": 1.0000399883233386,
    "supply": 3456.1035134,
    "icon": "https://metadata.coinbase.com/equity_icons/37fc406ca612c0231f6aba50bdcb1e8057958a075da45d718723986b8ddffd98.png",
    "first_mint": "2026-09-28T14:04:07Z",
    "spark": [
-    [
-     1796194800,
-     107.244227
-    ],
     [
      1796198400,
      107.78359
@@ -4497,16 +4493,20 @@
     ],
     [
      1796450400,
-     96.891714
+     97.217119
+    ],
+    [
+     1796454000,
+     97.159261
     ]
    ],
    "dex_close": 97.0253656901222,
    "last_close": 97.5199966430664,
    "today_open": null,
-   "implied_gap": 0.0010626246840179654,
+   "implied_gap": 0.006773212282831009,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 97.62362379868468
+   "implied_open": 98.18052028215087
   },
   {
    "symbol": "TTWOc",
@@ -4515,25 +4515,21 @@
    "address": "0xB200000000000000000000f720C26062Bc3067Da",
    "pool": "0x18907cae5a9c7b45f85c5d2e1f7508c27c134f83",
    "pool_name": "TTWOc / USDC 0.05%",
-   "dex_price": 230.016063496715,
-   "vol24": 2283399.42,
-   "reserve": 303471.15,
+   "dex_price": 230.774585272771,
+   "vol24": 2237660.62,
+   "reserve": 314349.47,
    "tx24": {
-    "buys": 2162,
-    "sells": 2156,
-    "buyers": 383,
-    "sellers": 397,
-    "unique_traders": 483
+    "buys": 2084,
+    "sells": 2163,
+    "buyers": 382,
+    "sellers": 404,
+    "unique_traders": 487
    },
    "multiplier": 1,
    "supply": 1657.75983288,
    "icon": "https://metadata.coinbase.com/equity_icons/ab6469891e1953bb08c7576e4f7536d79bcf36d45b3893c669ada2d928e940bb.png",
    "first_mint": "2026-09-28T14:01:31Z",
    "spark": [
-    [
-     1796194800,
-     241.116789
-    ],
     [
      1796198400,
      242.322102
@@ -4816,16 +4812,20 @@
     ],
     [
      1796450400,
-     230.359696
+     230.052631
+    ],
+    [
+     1796454000,
+     229.852033
     ]
    ],
    "dex_close": 231.44267283509498,
    "last_close": 232.3800048828125,
    "today_open": null,
-   "implied_gap": -0.006163985754677359,
+   "implied_gap": -0.002886622221132118,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 230.947617843043
+   "implied_open": 231.709211596971
   },
   {
    "symbol": "HOODc",
@@ -4833,26 +4833,22 @@
    "name": "Robinhood Markets, Inc.",
    "address": "0xb2000000000000000000006F944897540579D3f2",
    "pool": "0x25b45ff27bd03dafa0c0bf458762ffd0911fa9de",
-   "pool_name": "HOODc / USDC 0.049%",
-   "dex_price": 67.6627981800929,
-   "vol24": 2018221.22,
-   "reserve": 43848.9,
+   "pool_name": "HOODc / USDC 0.089%",
+   "dex_price": 68.2955468506511,
+   "vol24": 1990326.31,
+   "reserve": 45861.77,
    "tx24": {
-    "buys": 3932,
-    "sells": 4678,
-    "buyers": 387,
-    "sellers": 372,
-    "unique_traders": 487
+    "buys": 3789,
+    "sells": 4492,
+    "buyers": 388,
+    "sellers": 383,
+    "unique_traders": 494
    },
    "multiplier": 1,
    "supply": 5530.31773418,
    "icon": "https://metadata.coinbase.com/equity_icons/82d198cb98731cba0ce74c93cbb9bf9a2788182a335de038c3b926a56f5461f1.png",
    "first_mint": "2026-11-10T20:03:51Z",
    "spark": [
-    [
-     1796194800,
-     72.627304
-    ],
     [
      1796198400,
      73.007852
@@ -5135,16 +5131,20 @@
     ],
     [
      1796450400,
-     67.904364
+     67.776472
+    ],
+    [
+     1796454000,
+     67.920854
     ]
    ],
    "dex_close": 68.6902547876613,
    "last_close": 69.05999755859375,
    "today_open": null,
-   "implied_gap": -0.014957822048331626,
+   "implied_gap": -0.005746199926471962,
    "band": 0.01186,
-   "confidence": "medium",
-   "implied_open": 68.02701040445409
+   "confidence": "low",
+   "implied_open": 68.6631650057004
   },
   {
    "symbol": "HIMSc",
@@ -5153,25 +5153,21 @@
    "address": "0xB20000000000000000000043a599976181Bcf336",
    "pool": "0x41d7793faa4ca181b6f021423ff3f9015c00b2ff",
    "pool_name": "HIMSc / USDC 0.05%",
-   "dex_price": 14.7509557705387,
-   "vol24": 1807277.13,
-   "reserve": 201385.94,
+   "dex_price": 14.8395609196136,
+   "vol24": 1698993.78,
+   "reserve": 318838.2,
    "tx24": {
-    "buys": 2661,
-    "sells": 2484,
-    "buyers": 285,
-    "sellers": 322,
-    "unique_traders": 375
+    "buys": 2496,
+    "sells": 2354,
+    "buyers": 275,
+    "sellers": 320,
+    "unique_traders": 373
    },
    "multiplier": 1,
    "supply": 20761.82463515,
    "icon": "https://metadata.coinbase.com/equity_icons/c5c723e9033c85cb8ee016a0674a3e1bdc0b2d3027a86aeb8108895479f22a3b.png",
    "first_mint": "2026-09-28T14:00:15Z",
    "spark": [
-    [
-     1796194800,
-     15.233515
-    ],
     [
      1796198400,
      15.306587
@@ -5454,16 +5450,20 @@
     ],
     [
      1796450400,
-     14.730552
+     14.784843
+    ],
+    [
+     1796454000,
+     14.839561
     ]
    ],
    "dex_close": 14.793278609325998,
    "last_close": 14.869999885559082,
    "today_open": null,
-   "implied_gap": -0.002860950564441911,
+   "implied_gap": 0.003128603976837452,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 14.827457550993241
+   "implied_open": 14.916522226336614
   },
   {
    "symbol": "PLTRc",
@@ -5471,26 +5471,22 @@
    "name": "Palantir Technologies Inc.",
    "address": "0xb2000000000000000000007d16372840dF4dAbbe",
    "pool": "0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
-   "pool_name": "PLTRc / USDC 0.063%",
-   "dex_price": 176.008636727656,
-   "vol24": 1361786.73,
-   "reserve": 119212.4,
+   "pool_name": "PLTRc / USDC 0.056%",
+   "dex_price": 177.17469358487,
+   "vol24": 1318064.48,
+   "reserve": 123407.71,
    "tx24": {
-    "buys": 2974,
-    "sells": 3448,
+    "buys": 2842,
+    "sells": 3220,
     "buyers": 420,
-    "sellers": 428,
-    "unique_traders": 499
+    "sellers": 429,
+    "unique_traders": 498
    },
    "multiplier": 1,
    "supply": 3115.37660138,
    "icon": "https://metadata.coinbase.com/equity_icons/cb8ee560fcd2d52473592e8dbbe3ab4f3e75f4732405a1acbfff8dfc652dd602.png",
    "first_mint": "2026-09-24T19:29:27Z",
    "spark": [
-    [
-     1796194800,
-     178.663678
-    ],
     [
      1796198400,
      179.494002
@@ -5773,16 +5769,20 @@
     ],
     [
      1796450400,
-     176.953831
+     176.159274
+    ],
+    [
+     1796454000,
+     176.113038
     ]
    ],
    "dex_close": 177.002398012925,
    "last_close": 177.9199981689453,
    "today_open": null,
-   "implied_gap": -0.005614394473889672,
+   "implied_gap": 0.0009734081225973856,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 176.92108511443112
+   "implied_open": 178.09318694033547
   },
   {
    "symbol": "NFLXc",
@@ -5790,30 +5790,22 @@
    "name": "Netflix Inc",
    "address": "0xb20000000000000000000058B8c947e44011dFE6",
    "pool": "0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
-   "pool_name": "NFLXc / USDC 0.023%",
-   "dex_price": 57.5967656021452,
-   "vol24": 1139527.74,
-   "reserve": 458371.72,
+   "pool_name": "NFLXc / USDC 0.056%",
+   "dex_price": 57.7800370063963,
+   "vol24": 1075193.75,
+   "reserve": 480438.49,
    "tx24": {
-    "buys": 1343,
-    "sells": 1362,
-    "buyers": 293,
-    "sellers": 302,
-    "unique_traders": 389
+    "buys": 1290,
+    "sells": 1336,
+    "buyers": 287,
+    "sellers": 295,
+    "unique_traders": 381
    },
    "multiplier": 1,
    "supply": 8012.48012514,
    "icon": "https://metadata.coinbase.com/equity_icons/a05b651716324c9658fa72b80f6a0c75345326792d50b047eee01d3b631e16a5.png",
    "first_mint": "2026-09-24T19:28:49Z",
    "spark": [
-    [
-     1796191200,
-     60.990371
-    ],
-    [
-     1796194800,
-     61.200907
-    ],
     [
      1796198400,
      61.648724
@@ -6093,15 +6085,23 @@
     [
      1796446800,
      57.596766
+    ],
+    [
+     1796450400,
+     57.615174
+    ],
+    [
+     1796454000,
+     57.780037
     ]
    ],
    "dex_close": 57.6940863290491,
    "last_close": 57.97999954223633,
    "today_open": null,
-   "implied_gap": -0.0016868405948722298,
+   "implied_gap": 0.001489765811646393,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 57.88219652531781
+   "implied_open": 58.06637616331363
   },
   {
    "symbol": "INTCc",
@@ -6109,16 +6109,16 @@
    "name": "Intel Corporation",
    "address": "0xB2000000000000000000004AFF16039bA04bdFBc",
    "pool": "0x3d384288fa79b51de882b06b617ab7989ccad4f3",
-   "pool_name": "INTCc / USDC 0.167%",
-   "dex_price": 57.6481323860322,
-   "vol24": 607412.5,
-   "reserve": 14811.12,
+   "pool_name": "INTCc / USDC 0.19%",
+   "dex_price": 57.9600887013251,
+   "vol24": 610043.64,
+   "reserve": 15547.13,
    "tx24": {
-    "buys": 1088,
-    "sells": 1358,
-    "buyers": 188,
-    "sellers": 200,
-    "unique_traders": 275
+    "buys": 1112,
+    "sells": 1388,
+    "buyers": 194,
+    "sellers": 205,
+    "unique_traders": 281
    },
    "multiplier": 1,
    "supply": 2961.28145788,
@@ -6126,12 +6126,8 @@
    "first_mint": "2026-10-26T21:53:01Z",
    "nav": 57.185,
    "nav_updated": 1796425668,
-   "nav_premium": 0.00809884385821813,
+   "nav_premium": 0.01355405615677352,
    "spark": [
-    [
-     1796187600,
-     60.347071
-    ],
     [
      1796191200,
      60.052774
@@ -6414,16 +6410,20 @@
     ],
     [
      1796450400,
-     57.929687
+     57.728163
+    ],
+    [
+     1796454000,
+     57.610022
     ]
    ],
    "dex_close": 58.23604066856959,
    "last_close": 58.5099983215332,
    "today_open": null,
-   "implied_gap": -0.010095265333769365,
+   "implied_gap": -0.0047385083889026625,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 57.91932436379893
+   "implied_open": 58.23274820365194
   },
   {
    "symbol": "AVGOc",
@@ -6431,30 +6431,22 @@
    "name": "Broadcom Inc.",
    "address": "0xB200000000000000000000Fc737aeA6196aB5a4c",
    "pool": "0x086a1447d0851f0aea9d09d6c547fec8e97be413",
-   "pool_name": "AVGOc / USDC 0.098%",
-   "dex_price": 314.979344116751,
-   "vol24": 603544.33,
-   "reserve": 20381.78,
+   "pool_name": "AVGOc / USDC 0.049%",
+   "dex_price": 316.185245802036,
+   "vol24": 581684.94,
+   "reserve": 20458.5,
    "tx24": {
-    "buys": 1871,
-    "sells": 2028,
-    "buyers": 293,
-    "sellers": 307,
-    "unique_traders": 408
+    "buys": 1764,
+    "sells": 1900,
+    "buyers": 288,
+    "sellers": 295,
+    "unique_traders": 395
    },
    "multiplier": 1,
    "supply": 1070.28945926,
    "icon": "https://metadata.coinbase.com/equity_icons/05ae387b9635774d2724b23f7fac0bd3100fe0023f4c35587b5a28db7b8768c4.png",
    "first_mint": "2026-09-24T19:22:27Z",
    "spark": [
-    [
-     1796191200,
-     332.670342
-    ],
-    [
-     1796194800,
-     333.496273
-    ],
     [
      1796198400,
      335.459713
@@ -6733,16 +6725,24 @@
     ],
     [
      1796446800,
-     316.90561
+     314.979344
+    ],
+    [
+     1796450400,
+     317.894317
+    ],
+    [
+     1796454000,
+     316.185246
     ]
    ],
    "dex_close": 316.14720093290197,
    "last_close": 317.17999267578125,
    "today_open": null,
-   "implied_gap": -0.003694028644583236,
+   "implied_gap": 0.00012033909843811585,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 316.0083206973482
+   "implied_open": 317.21816183014244
   },
   {
    "symbol": "SKHYc",
@@ -6750,30 +6750,22 @@
    "name": "SK hynix Inc.",
    "address": "0xb200000000000000000000187f7071D6E321a7d2",
    "pool": "0xebc746a47ebb274de1dbdc9a465e6c5c2301c5da",
-   "pool_name": "SKHYc / USDC 0.171%",
-   "dex_price": 131.817082799891,
-   "vol24": 335990.66,
-   "reserve": 70456.12,
+   "pool_name": "SKHYc / USDC 0.05%",
+   "dex_price": 132.876743225265,
+   "vol24": 320140.69,
+   "reserve": 70944.15,
    "tx24": {
-    "buys": 2585,
-    "sells": 3553,
+    "buys": 2438,
+    "sells": 3285,
     "buyers": 321,
-    "sellers": 352,
-    "unique_traders": 456
+    "sellers": 340,
+    "unique_traders": 448
    },
    "multiplier": 1,
    "supply": 2440.7041319,
    "icon": "https://metadata.coinbase.com/equity_icons/d60ca6d297c51ce1dbab713c3ea1fd66f0ff0c79f48b8958521ec7b01f67cabe.png",
    "first_mint": "2026-10-09T18:18:41Z",
    "spark": [
-    [
-     1796191200,
-     130.888238
-    ],
-    [
-     1796194800,
-     130.857412
-    ],
     [
      1796198400,
      131.612225
@@ -7053,15 +7045,23 @@
     [
      1796446800,
      131.817083
+    ],
+    [
+     1796450400,
+     132.255177
+    ],
+    [
+     1796454000,
+     132.701033
     ]
    ],
    "dex_close": 131.88369346338698,
    "last_close": 132.32000732421875,
    "today_open": null,
-   "implied_gap": -0.0005050712620090492,
+   "implied_gap": 0.007529738785740703,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 132.25317629113047
+   "implied_open": 133.31634241549742
   },
   {
    "symbol": "CRCLc",
@@ -7070,15 +7070,15 @@
    "address": "0xB20000000000000000000019f6E7C675b73C2e4D",
    "pool": "0x294666ad6a415e8c33af801225c04079bb4f1133",
    "pool_name": "CRCLc / USDC 0.05%",
-   "dex_price": 43.1217123327727,
-   "vol24": 313198.21,
-   "reserve": 36572.28,
+   "dex_price": 43.665405817841,
+   "vol24": 300677.72,
+   "reserve": 37457.91,
    "tx24": {
-    "buys": 3557,
-    "sells": 4804,
-    "buyers": 389,
-    "sellers": 415,
-    "unique_traders": 554
+    "buys": 3487,
+    "sells": 4748,
+    "buyers": 388,
+    "sellers": 418,
+    "unique_traders": 552
    },
    "multiplier": 1,
    "supply": 3925.33174319,
@@ -7086,16 +7086,8 @@
    "first_mint": "2026-10-26T21:53:11Z",
    "nav": 43.335,
    "nav_updated": 1796432255,
-   "nav_premium": -0.004921833788561147,
+   "nav_premium": 0.0076244563941616494,
    "spark": [
-    [
-     1796191200,
-     48.512014
-    ],
-    [
-     1796194800,
-     48.894549
-    ],
     [
      1796198400,
      49.011976
@@ -7375,15 +7367,23 @@
     [
      1796446800,
      42.927807
+    ],
+    [
+     1796450400,
+     43.29833
+    ],
+    [
+     1796454000,
+     43.451505
     ]
    ],
    "dex_close": 44.395521240563895,
    "last_close": 44.70000076293945,
    "today_open": null,
-   "implied_gap": -0.028692284090750197,
+   "implied_gap": -0.01644569997875811,
    "band": 0.01186,
-   "confidence": "high",
-   "implied_open": 43.417455642192444
+   "confidence": "medium",
+   "implied_open": 43.96487796134189
   },
   {
    "symbol": "MRVLc",
@@ -7392,29 +7392,21 @@
    "address": "0xB200000000000000000000eC3c4c7395Cc609813",
    "pool": "0x611ab290422d534d9595b01e648911fefa963137",
    "pool_name": "MRVLc / USDC 0.05%",
-   "dex_price": 150.511799774718,
-   "vol24": 265780.42,
-   "reserve": 14985.91,
+   "dex_price": 150.994224524235,
+   "vol24": 260238.36,
+   "reserve": 15021.23,
    "tx24": {
-    "buys": 1681,
-    "sells": 1993,
-    "buyers": 221,
-    "sellers": 221,
-    "unique_traders": 240
+    "buys": 1609,
+    "sells": 1878,
+    "buyers": 220,
+    "sellers": 217,
+    "unique_traders": 239
    },
    "multiplier": 1.0000018650482796,
    "supply": 858.78949823,
    "icon": "https://metadata.coinbase.com/equity_icons/d58939c6dddb2b72c5835c3919644ce758038a1964a39777863b73be90a63891.png",
    "first_mint": "2026-09-28T14:03:05Z",
    "spark": [
-    [
-     1796191200,
-     140.906465
-    ],
-    [
-     1796194800,
-     140.706897
-    ],
     [
      1796198400,
      141.653853
@@ -7693,335 +7685,24 @@
     ],
     [
      1796446800,
-     150.055066
+     149.484382
+    ],
+    [
+     1796450400,
+     150.359897
+    ],
+    [
+     1796454000,
+     150.136776
     ]
    ],
    "dex_close": 151.312181413853,
    "last_close": 151.91000366210938,
    "today_open": null,
-   "implied_gap": -0.005289604786979263,
+   "implied_gap": -0.0021013304193161497,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 151.10645977954823
-  },
-  {
-   "symbol": "BEc",
-   "ticker": "BE",
-   "name": "Bloom Energy Corporation",
-   "address": "0xb20000000000000000000016f9dfe862feBA122b",
-   "pool": "0xde2bfe5409ad9e825cdb3562a06edafb9d753dfc",
-   "pool_name": "BEc / USDC 0.079%",
-   "dex_price": 211.423102423546,
-   "vol24": 116277.75,
-   "reserve": 8639.35,
-   "tx24": {
-    "buys": 1764,
-    "sells": 1905,
-    "buyers": 156,
-    "sellers": 137,
-    "unique_traders": 192
-   },
-   "multiplier": 1,
-   "supply": 1054.20791458,
-   "icon": "https://metadata.coinbase.com/equity_icons/d70bb7fb735dcde077a73666df4739c3ef2c8eb23033fd6dc863f1693e5fa80b.png",
-   "first_mint": "2026-09-28T13:56:45Z",
-   "spark": [
-    [
-     1796191200,
-     214.395806
-    ],
-    [
-     1796194800,
-     214.479614
-    ],
-    [
-     1796198400,
-     215.656724
-    ],
-    [
-     1796202000,
-     211.650924
-    ],
-    [
-     1796205600,
-     211.238337
-    ],
-    [
-     1796209200,
-     214.292783
-    ],
-    [
-     1796212800,
-     217.848638
-    ],
-    [
-     1796216400,
-     217.747261
-    ],
-    [
-     1796220000,
-     222.447091
-    ],
-    [
-     1796223600,
-     221.791019
-    ],
-    [
-     1796227200,
-     222.988891
-    ],
-    [
-     1796230800,
-     228.972378
-    ],
-    [
-     1796234400,
-     226.088099
-    ],
-    [
-     1796238000,
-     227.587758
-    ],
-    [
-     1796241600,
-     224.432132
-    ],
-    [
-     1796245200,
-     224.405966
-    ],
-    [
-     1796248800,
-     223.421937
-    ],
-    [
-     1796252400,
-     219.900463
-    ],
-    [
-     1796256000,
-     220.737153
-    ],
-    [
-     1796259600,
-     228.446833
-    ],
-    [
-     1796263200,
-     229.448525
-    ],
-    [
-     1796266800,
-     233.90287
-    ],
-    [
-     1796270400,
-     235.09109
-    ],
-    [
-     1796274000,
-     231.682949
-    ],
-    [
-     1796277600,
-     234.814974
-    ],
-    [
-     1796281200,
-     232.48889
-    ],
-    [
-     1796284800,
-     231.590901
-    ],
-    [
-     1796288400,
-     228.86871
-    ],
-    [
-     1796292000,
-     228.850981
-    ],
-    [
-     1796295600,
-     225.505675
-    ],
-    [
-     1796299200,
-     222.767755
-    ],
-    [
-     1796302800,
-     228.417426
-    ],
-    [
-     1796306400,
-     228.188828
-    ],
-    [
-     1796310000,
-     229.542924
-    ],
-    [
-     1796313600,
-     230.397107
-    ],
-    [
-     1796317200,
-     232.76563
-    ],
-    [
-     1796320800,
-     230.544594
-    ],
-    [
-     1796324400,
-     227.695881
-    ],
-    [
-     1796328000,
-     226.970585
-    ],
-    [
-     1796331600,
-     227.981114
-    ],
-    [
-     1796335200,
-     228.620784
-    ],
-    [
-     1796338800,
-     227.416394
-    ],
-    [
-     1796342400,
-     227.914819
-    ],
-    [
-     1796346000,
-     227.059886
-    ],
-    [
-     1796349600,
-     216.30502
-    ],
-    [
-     1796353200,
-     216.06733
-    ],
-    [
-     1796356800,
-     213.045528
-    ],
-    [
-     1796360400,
-     208.384912
-    ],
-    [
-     1796364000,
-     211.838008
-    ],
-    [
-     1796367600,
-     209.385287
-    ],
-    [
-     1796371200,
-     209.722787
-    ],
-    [
-     1796374800,
-     209.434274
-    ],
-    [
-     1796378400,
-     211.444454
-    ],
-    [
-     1796382000,
-     211.986667
-    ],
-    [
-     1796385600,
-     213.366646
-    ],
-    [
-     1796389200,
-     213.798452
-    ],
-    [
-     1796392800,
-     215.290628
-    ],
-    [
-     1796396400,
-     213.493543
-    ],
-    [
-     1796400000,
-     217.924389
-    ],
-    [
-     1796403600,
-     217.854476
-    ],
-    [
-     1796407200,
-     217.409385
-    ],
-    [
-     1796410800,
-     214.531653
-    ],
-    [
-     1796414400,
-     214.387393
-    ],
-    [
-     1796418000,
-     213.340917
-    ],
-    [
-     1796421600,
-     213.073732
-    ],
-    [
-     1796425200,
-     230.067177
-    ],
-    [
-     1796428800,
-     210.665284
-    ],
-    [
-     1796432400,
-     210.292013
-    ],
-    [
-     1796436000,
-     211.604003
-    ],
-    [
-     1796439600,
-     212.794364
-    ],
-    [
-     1796443200,
-     211.464022
-    ],
-    [
-     1796446800,
-     211.423102
-    ]
-   ],
-   "dex_close": 214.387393033701,
-   "last_close": 215.50999450683594,
-   "today_open": null,
-   "implied_gap": -0.013826795354934918,
-   "band": 0.01186,
-   "confidence": "medium",
-   "implied_open": 212.53018191584678
+   "implied_open": 151.59079055041576
   },
   {
    "symbol": "LLYc",
@@ -8030,25 +7711,21 @@
    "address": "0xB200000000000000000000f1a0F91e34892E4718",
    "pool": "0x2b7ee4623ec6afbc1e587b2668c0ed8f3ff44949",
    "pool_name": "LLYc / USDC 0.05%",
-   "dex_price": 1428.2977938762,
-   "vol24": 115398.63,
-   "reserve": 220952.4,
+   "dex_price": 1432.62876656491,
+   "vol24": 113657.48,
+   "reserve": 222741.2,
    "tx24": {
-    "buys": 447,
-    "sells": 470,
-    "buyers": 124,
-    "sellers": 122,
-    "unique_traders": 200
+    "buys": 433,
+    "sells": 458,
+    "buyers": 122,
+    "sellers": 120,
+    "unique_traders": 196
    },
    "multiplier": 1,
    "supply": 141.67322251,
    "icon": "https://metadata.coinbase.com/equity_icons/0b4d7572da33930f741d650ba269e4d324ad584b760fa3e2319b4112798168a8.png",
    "first_mint": "2026-09-24T19:27:07Z",
    "spark": [
-    [
-     1796180400,
-     1385.710085
-    ],
     [
      1796184000,
      1382.722656
@@ -8332,15 +8009,338 @@
     [
      1796446800,
      1428.297794
+    ],
+    [
+     1796450400,
+     1432.628767
     ]
    ],
    "dex_close": 1426.6801119335598,
    "last_close": 1424.0699462890625,
    "today_open": null,
-   "implied_gap": 0.0011338785261734152,
+   "implied_gap": 0.004169578437094756,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 1425.6846686209285
+   "implied_open": 1430.007717630024
+  },
+  {
+   "symbol": "BEc",
+   "ticker": "BE",
+   "name": "Bloom Energy Corporation",
+   "address": "0xb20000000000000000000016f9dfe862feBA122b",
+   "pool": "0xde2bfe5409ad9e825cdb3562a06edafb9d753dfc",
+   "pool_name": "BEc / USDC 0.08%",
+   "dex_price": 212.990507534222,
+   "vol24": 112148.36,
+   "reserve": 8262.14,
+   "tx24": {
+    "buys": 1636,
+    "sells": 1764,
+    "buyers": 155,
+    "sellers": 136,
+    "unique_traders": 192
+   },
+   "multiplier": 1,
+   "supply": 1054.20791458,
+   "icon": "https://metadata.coinbase.com/equity_icons/d70bb7fb735dcde077a73666df4739c3ef2c8eb23033fd6dc863f1693e5fa80b.png",
+   "first_mint": "2026-09-28T13:56:45Z",
+   "spark": [
+    [
+     1796198400,
+     215.656724
+    ],
+    [
+     1796202000,
+     211.650924
+    ],
+    [
+     1796205600,
+     211.238337
+    ],
+    [
+     1796209200,
+     214.292783
+    ],
+    [
+     1796212800,
+     217.848638
+    ],
+    [
+     1796216400,
+     217.747261
+    ],
+    [
+     1796220000,
+     222.447091
+    ],
+    [
+     1796223600,
+     221.791019
+    ],
+    [
+     1796227200,
+     222.988891
+    ],
+    [
+     1796230800,
+     228.972378
+    ],
+    [
+     1796234400,
+     226.088099
+    ],
+    [
+     1796238000,
+     227.587758
+    ],
+    [
+     1796241600,
+     224.432132
+    ],
+    [
+     1796245200,
+     224.405966
+    ],
+    [
+     1796248800,
+     223.421937
+    ],
+    [
+     1796252400,
+     219.900463
+    ],
+    [
+     1796256000,
+     220.737153
+    ],
+    [
+     1796259600,
+     228.446833
+    ],
+    [
+     1796263200,
+     229.448525
+    ],
+    [
+     1796266800,
+     233.90287
+    ],
+    [
+     1796270400,
+     235.09109
+    ],
+    [
+     1796274000,
+     231.682949
+    ],
+    [
+     1796277600,
+     234.814974
+    ],
+    [
+     1796281200,
+     232.48889
+    ],
+    [
+     1796284800,
+     231.590901
+    ],
+    [
+     1796288400,
+     228.86871
+    ],
+    [
+     1796292000,
+     228.850981
+    ],
+    [
+     1796295600,
+     225.505675
+    ],
+    [
+     1796299200,
+     222.767755
+    ],
+    [
+     1796302800,
+     228.417426
+    ],
+    [
+     1796306400,
+     228.188828
+    ],
+    [
+     1796310000,
+     229.542924
+    ],
+    [
+     1796313600,
+     230.397107
+    ],
+    [
+     1796317200,
+     232.76563
+    ],
+    [
+     1796320800,
+     230.544594
+    ],
+    [
+     1796324400,
+     227.695881
+    ],
+    [
+     1796328000,
+     226.970585
+    ],
+    [
+     1796331600,
+     227.981114
+    ],
+    [
+     1796335200,
+     228.620784
+    ],
+    [
+     1796338800,
+     227.416394
+    ],
+    [
+     1796342400,
+     227.914819
+    ],
+    [
+     1796346000,
+     227.059886
+    ],
+    [
+     1796349600,
+     216.30502
+    ],
+    [
+     1796353200,
+     216.06733
+    ],
+    [
+     1796356800,
+     213.045528
+    ],
+    [
+     1796360400,
+     208.384912
+    ],
+    [
+     1796364000,
+     211.838008
+    ],
+    [
+     1796367600,
+     209.385287
+    ],
+    [
+     1796371200,
+     209.722787
+    ],
+    [
+     1796374800,
+     209.434274
+    ],
+    [
+     1796378400,
+     211.444454
+    ],
+    [
+     1796382000,
+     211.986667
+    ],
+    [
+     1796385600,
+     213.366646
+    ],
+    [
+     1796389200,
+     213.798452
+    ],
+    [
+     1796392800,
+     215.290628
+    ],
+    [
+     1796396400,
+     213.493543
+    ],
+    [
+     1796400000,
+     217.924389
+    ],
+    [
+     1796403600,
+     217.854476
+    ],
+    [
+     1796407200,
+     217.409385
+    ],
+    [
+     1796410800,
+     214.531653
+    ],
+    [
+     1796414400,
+     214.387393
+    ],
+    [
+     1796418000,
+     213.340917
+    ],
+    [
+     1796421600,
+     213.073732
+    ],
+    [
+     1796425200,
+     230.067177
+    ],
+    [
+     1796428800,
+     210.665284
+    ],
+    [
+     1796432400,
+     210.292013
+    ],
+    [
+     1796436000,
+     211.604003
+    ],
+    [
+     1796439600,
+     212.794364
+    ],
+    [
+     1796443200,
+     211.464022
+    ],
+    [
+     1796446800,
+     211.423102
+    ],
+    [
+     1796450400,
+     212.281396
+    ],
+    [
+     1796454000,
+     212.990508
+    ]
+   ],
+   "dex_close": 214.387393033701,
+   "last_close": 215.50999450683594,
+   "today_open": null,
+   "implied_gap": -0.006515707289091455,
+   "band": 0.01186,
+   "confidence": "low",
+   "implied_open": 214.1057944647557
   },
   {
    "symbol": "MRNAc",
@@ -8349,14 +8349,14 @@
    "address": "0xB200000000000000000000e215e9B76ecBA02468",
    "pool": "0x4ae3780242f43ef63c471fb8c2e9d30ec5fd5821",
    "pool_name": "MRNAc / USDC 0.05%",
-   "dex_price": 253.10611403314,
-   "vol24": 109394.24,
-   "reserve": 233300.28,
+   "dex_price": 255.451395083355,
+   "vol24": 105638.34,
+   "reserve": 234163.97,
    "tx24": {
-    "buys": 925,
-    "sells": 1057,
-    "buyers": 164,
-    "sellers": 175,
+    "buys": 877,
+    "sells": 994,
+    "buyers": 165,
+    "sellers": 169,
     "unique_traders": 201
    },
    "multiplier": 1,
@@ -8364,10 +8364,6 @@
    "icon": "https://metadata.coinbase.com/equity_icons/98d174e79a7238a1866a1f7e5d0a3a49f95e566affef238e5c5e3ab970924d7a.png",
    "first_mint": "2026-09-28T14:01:55Z",
    "spark": [
-    [
-     1796194800,
-     236.268953
-    ],
     [
      1796198400,
      238.168863
@@ -8650,16 +8646,20 @@
     ],
     [
      1796450400,
-     252.509057
+     253.034832
+    ],
+    [
+     1796454000,
+     253.919419
     ]
    ],
    "dex_close": 253.657823584682,
    "last_close": 253.33999633789062,
    "today_open": null,
-   "implied_gap": -0.0021750149226437143,
+   "implied_gap": 0.007070830591094479,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 252.7889780653532
+   "implied_open": 255.13132053394435
   },
   {
    "symbol": "MCDc",
@@ -8667,30 +8667,22 @@
    "name": "McDonald's Corporation",
    "address": "0xb200000000000000000000d2f4cf2f7DEBB244BB",
    "pool": "0x743f16ee460ab7401321e7f35c3fd187eff7d711",
-   "pool_name": "MCDc / USDC 0.058%",
-   "dex_price": 284.630003635582,
-   "vol24": 28471.78,
-   "reserve": 219185.05,
+   "pool_name": "MCDc / USDC 0.082%",
+   "dex_price": 284.70265473603,
+   "vol24": 27523.89,
+   "reserve": 221280.36,
    "tx24": {
-    "buys": 115,
-    "sells": 147,
+    "buys": 113,
+    "sells": 143,
     "buyers": 46,
-    "sellers": 50,
-    "unique_traders": 72
+    "sellers": 46,
+    "unique_traders": 68
    },
    "multiplier": 1,
    "supply": 585.43807239,
    "icon": "https://metadata.coinbase.com/equity_icons/8b9c9a9bb83fc0c94cbbb3a0233887c55a816333f21dfed4688559666bca905c.png",
    "first_mint": "2026-11-18T18:47:58Z",
    "spark": [
-    [
-     1796180400,
-     273.620708
-    ],
-    [
-     1796184000,
-     272.330284
-    ],
     [
      1796191200,
      273.572196
@@ -8970,15 +8962,23 @@
     [
      1796446800,
      284.630004
+    ],
+    [
+     1796450400,
+     284.627676
+    ],
+    [
+     1796454000,
+     284.702655
     ]
    ],
    "dex_close": 284.28556918208,
    "last_close": 284.6400146484375,
    "today_open": null,
-   "implied_gap": 0.0012115790980631314,
+   "implied_gap": 0.0014671358632449838,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 284.9848785406579
+   "implied_open": 285.05762022204283
   },
   {
    "symbol": "BRK.Bc",
@@ -8986,26 +8986,22 @@
    "name": "Berkshire Hathaway Inc. Class B",
    "address": "0xb20000000000000000000024170488e788CBbCb4",
    "pool": "0xbc5682de77d729397739982a577b7963ef2f6556",
-   "pool_name": "brk.bc / USDC 0.119%",
-   "dex_price": 582.636452847508,
-   "vol24": 10221.58,
-   "reserve": 209195.79,
+   "pool_name": "brk.bc / USDC 0.134%",
+   "dex_price": 584.118581374967,
+   "vol24": 10235.87,
+   "reserve": 210574.47,
    "tx24": {
-    "buys": 57,
-    "sells": 62,
+    "buys": 56,
+    "sells": 63,
     "buyers": 3,
-    "sellers": 7,
-    "unique_traders": 7
+    "sellers": 8,
+    "unique_traders": 8
    },
    "multiplier": 1,
    "supply": 251.16992071,
    "icon": "https://metadata.coinbase.com/equity_icons/bbc3f19dc7938d050ec626ee066c73a804097ebe8faaf9cc0151b06fc84ea467.png",
    "first_mint": "2026-11-16T18:01:26Z",
    "spark": [
-    [
-     1796086800,
-     572.449783
-    ],
     [
      1796094000,
      572.274482
@@ -9289,18 +9285,22 @@
     [
      1796443200,
      582.636453
+    ],
+    [
+     1796454000,
+     584.118581
     ]
    ],
    "dex_close": 577.737537895685,
    "last_close": 581.9500122070312,
    "today_open": null,
-   "implied_gap": 0.008479481824335888,
+   "implied_gap": 0.011044882945504764,
    "band": 0.01186,
    "confidence": "low",
-   "implied_open": 586.8846467582129
+   "implied_open": 588.377581971993
   }
  ],
- "base_block": 66301710,
+ "base_block": 66332339,
  "notes": [],
  "scoreboard": {
   "backtest": {
@@ -9606,131 +9606,131 @@
   }
  },
  "flows": {
-  "since": "2026-12-03T23:00:00-05:00",
-  "net_usd": 1554267.1184256775,
+  "since": "2026-12-04T02:00:00-05:00",
+  "net_usd": 636850.4561650425,
   "movers": [
    {
     "symbol": "NVDAc",
-    "delta": 4153.765525010007,
-    "usd": 555828.6742274611,
+    "delta": 2285.7703935600002,
+    "usd": 307653.94909195,
     "supply": 79904.11706068
    },
    {
     "symbol": "SPCXc",
-    "delta": 2111.0752054600016,
-    "usd": 276888.3474804435,
+    "delta": 1944.0752054600016,
+    "usd": 256032.8831081467,
     "supply": 32509.48169209
    },
    {
-    "symbol": "AMZNc",
-    "delta": 848.0,
-    "usd": 214050.9819659175,
-    "supply": 10193.50295316
-   },
-   {
-    "symbol": "GOOGLc",
-    "delta": 485.8167894700018,
-    "usd": 137583.04575135597,
-    "supply": 37631.15785438
-   },
-   {
-    "symbol": "METAc",
-    "delta": 136.95702394,
-    "usd": 84935.93749642864,
-    "supply": 9629.32173758
+    "symbol": "SNDKc",
+    "delta": -188.0,
+    "usd": -153332.04177761925,
+    "supply": 2292.53853669
    },
    {
     "symbol": "MSFTc",
     "delta": 154.71329219000017,
-    "usd": 69176.98216841825,
+    "usd": 69602.84604784462,
     "supply": 2868.50039365
    },
    {
-    "symbol": "ANTc",
-    "delta": 513.49110449,
-    "usd": 65163.391181223786,
-    "supply": 11885.07210164
+    "symbol": "AMZNc",
+    "delta": 254.0,
+    "usd": 64484.7528128567,
+    "supply": 10193.50295316
    },
    {
     "symbol": "TSLAc",
     "delta": -124.82129266999982,
-    "usd": -50982.22141476407,
+    "usd": -51163.58756985498,
     "supply": 6108.29066844
    },
    {
     "symbol": "MSTRc",
     "delta": 829.0,
-    "usd": 49765.78521910071,
+    "usd": 50682.36579236596,
     "supply": 27167.97804302
+   },
+   {
+    "symbol": "METAc",
+    "delta": -75.97615924999991,
+    "usd": -47374.55203541489,
+    "supply": 9629.32173758
    },
    {
     "symbol": "ORCLc",
     "delta": 446.44129601999975,
-    "usd": 43362.15879447256,
+    "usd": 43609.51934931061,
     "supply": 3456.1035134
    },
    {
     "symbol": "INTCc",
     "delta": 685.4994591899999,
-    "usd": 39517.763573938595,
+    "usd": 39731.60945936278,
     "supply": 2961.28145788
    },
    {
     "symbol": "TTWOc",
     "delta": -168.50298061000012,
-    "usd": -38758.39228737552,
+    "usd": -38886.20546749855,
     "supply": 1657.75983288
+   },
+   {
+    "symbol": "GOOGLc",
+    "delta": -90.96569502999773,
+    "usd": -25837.035975689854,
+    "supply": 37631.15785438
    },
    {
     "symbol": "AAPLc",
     "delta": 70.96449010000015,
-    "usd": 24582.801501273207,
+    "usd": 24620.9485524053,
     "supply": 6332.00655128
    },
    {
     "symbol": "AMDc",
     "delta": 48.4099022800001,
-    "usd": 21721.733604250374,
+    "usd": 21846.1684512985,
     "supply": 1181.92668735
    },
    {
     "symbol": "HOODc",
     "delta": 254.48308086999987,
-    "usd": 17219.037341155064,
+    "usd": 17380.06117225511,
     "supply": 5530.31773418
    },
    {
     "symbol": "MUc",
     "delta": 20.997885970000198,
-    "usd": 15182.96304143576,
+    "usd": 15294.96535401916,
     "supply": 1550.71461113
+   },
+   {
+    "symbol": "ANTc",
+    "delta": 115.49110449,
+    "usd": 14692.005374344486,
+    "supply": 11885.07210164
    },
    {
     "symbol": "NFLXc",
     "delta": -217.66294514000037,
-    "usd": -12536.681631501191,
+    "usd": -12576.573025110429,
     "supply": 8012.48012514
    },
    {
     "symbol": "HIMSc",
     "delta": 837.6842105199976,
-    "usd": 12356.642739059114,
+    "usd": 12430.865873409928,
     "supply": 20761.82463515
    },
    {
     "symbol": "AVGOc",
     "delta": 36.3068060600001,
-    "usd": 11435.893959752912,
+    "usd": 11479.676398367981,
     "supply": 1070.28945926
-   },
-   {
-    "symbol": "LLYc",
-    "delta": 6.3880000699999755,
-    "usd": 9123.966407261976,
-    "supply": 141.67322251
    }
   ],
-  "snapshots": 22
+  "snapshots": 23
  },
- "elapsed_s": 292.0
+ "elapsed_s": 399.5
 }
