@@ -1,14 +1,14 @@
-# Gapcast brief: 2026-12-06 08:59 ET
+# Gapcast brief: 2026-12-06 10:43 ET
 
 NYSE is closed until Monday, Dec 7. Base never closed.
 
-Across 28 tokenized stocks on Base, $116.7M traded in the last 24 hours. The volume-weighted tape implies the market opens −0.01% on Monday, Dec 7.
+Across 28 tokenized stocks on Base, $118.3M traded in the last 24 hours. The volume-weighted tape implies the market opens +1.38% on Monday, Dec 7.
 
-Biggest implied gaps up: SNDK +2.64%, MU +1.68%, ANT +1.65%.
+Biggest implied gaps up: SNDK +4.01%, SPCX +2.22%, MU +2.17%.
 
-Biggest implied gaps down: MSTR −3.03%, NVDA −2.33%, INTC −1.31%.
+Biggest implied gaps down: MSTR −1.48%, TTWO −0.59%, MCD −0.18%.
 
-High-confidence calls (move at least twice the usual error, liquid pool): SNDK, MSTR.
+High-confidence calls (move at least twice the usual error, liquid pool): SNDK.
 
 Last graded open (Friday, Dec 4): called the direction on 22 of 24 clear calls, typical miss 0.94% versus 2.84% for 'no change'.
 
