@@ -1,10 +1,13 @@
 {
- "generated_at": "2026-12-08T15:30:36-05:00",
+ "generated_at": "2026-12-08T16:32:24-05:00",
  "lines": [
-  "NYSE is open. Gapcast is grading this morning's call.",
+  "NYSE is closed for the night. Base is not.",
+  "Across 29 tokenized stocks on Base, $152.6M traded in the last 24 hours. The volume-weighted tape implies the market opens \u22120.07% on Wednesday, Dec 9.",
+  "Biggest implied gaps up: NVDA +0.42%, SKHY +0.38%, AVGO +0.37%.",
+  "Biggest implied gaps down: MSFT \u22120.81%, ANT \u22120.70%, MCD \u22120.65%.",
   "Last graded open (Tuesday, Dec 8): called the direction on 18 of 20 clear calls, typical miss 0.83% versus 0.76% for 'no change'.",
   "Track record since the pools opened: 700 opens, direction right 93% of the time when the tape moved over half a percent; the tape explains 74% of opening gaps.",
-  "Onchain flows: net $1.7M of tokenized stock minted minus redeemed since 13:00 ET; largest: 12,048.52 NVDAc created.",
+  "Onchain flows: net $1.6M of tokenized stock minted minus redeemed since 16:00 ET; largest: 11,694.71 NVDAc created.",
   "Research only. Not investment advice. Coinbase tokenized stocks are not available to US persons."
  ]
 }
