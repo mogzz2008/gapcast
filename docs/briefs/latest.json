@@ -1,13 +1,14 @@
 {
- "generated_at": "2026-12-10T23:39:12-05:00",
+ "generated_at": "2026-12-11T03:38:27-05:00",
  "lines": [
   "NYSE is closed for the night. Base is not.",
-  "Across 30 tokenized stocks on Base, $162.4M traded in the last 24 hours. The volume-weighted tape implies the market opens \u22120.38% on Friday, Dec 11.",
-  "Biggest implied gaps up: LLY +1.20%, AAPL +0.99%, BRK.B +0.80%.",
-  "Biggest implied gaps down: SKHY \u22122.05%, BE \u22121.63%, LITE \u22121.35%.",
+  "Across 30 tokenized stocks on Base, $161.7M traded in the last 24 hours. The volume-weighted tape implies the market opens \u22121.04% on Friday, Dec 11.",
+  "Biggest implied gaps up: BRK.B +0.73%, LLY +0.44%, AAPL +0.26%.",
+  "Biggest implied gaps down: LITE \u22122.35%, ORCL \u22122.23%, MRVL \u22122.06%.",
+  "High-confidence calls (move at least twice the usual error, liquid pool): ORCL, HOOD, PLTR, BE, MRVL.",
   "Last graded open (Thursday, Dec 10): called the direction on 18 of 19 clear calls, typical miss 0.78% versus 1.43% for 'no change'.",
   "Track record since the pools opened: 700 opens, direction right 93% of the time when the tape moved over half a percent; the tape explains 74% of opening gaps.",
-  "Onchain flows: net $1.8M of tokenized stock minted minus redeemed since 22:00 ET; largest: 4,843.39 NVDAc created.",
+  "Onchain flows: net $2.8M of tokenized stock minted minus redeemed since 02:00 ET; largest: 7,236.11 NVDAc created.",
   "Research only. Not investment advice. Coinbase tokenized stocks are not available to US persons."
  ]
 }
