@@ -1,4 +1,4 @@
-# Gapcast brief: 2026-12-14 13:47 ET
+# Gapcast brief: 2026-12-14 15:17 ET
 
 NYSE is open. Gapcast is grading this morning's call.
 
@@ -6,6 +6,6 @@ Last graded open (Monday, Dec 14): called the direction on 11 of 13 clear calls,
 
 Track record since the pools opened: 700 opens, direction right 93% of the time when the tape moved over half a percent; the tape explains 74% of opening gaps.
 
-Onchain flows: net $613.3K of tokenized stock minted minus redeemed since 12:00 ET; largest: 3,398.17 NVDAc created.
+Onchain flows: net $968.5K of tokenized stock minted minus redeemed since 14:00 ET; largest: 5,107.25 NVDAc created.
 
 Research only. Not investment advice. Coinbase tokenized stocks are not available to US persons.
