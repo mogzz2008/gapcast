@@ -2626,5 +2626,293 @@
   "weekend": false,
   "made_at": "2026-12-17T09:27:32-05:00",
   "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "NVDAc",
+  "pred": -0.007936,
+  "act": -0.000871,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "METAc",
+  "pred": 0.009445,
+  "act": 0.00893,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "SNDKc",
+  "pred": -0.053233,
+  "act": -0.076334,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "ANTc",
+  "pred": 0.011127,
+  "act": 0.001527,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "AMZNc",
+  "pred": 0.00659,
+  "act": 0.005358,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "GOOGLc",
+  "pred": -0.001155,
+  "act": -0.002143,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "SPCXc",
+  "pred": 0.00661,
+  "act": -0.006233,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "AMDc",
+  "pred": -0.011752,
+  "act": -0.009799,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "MUc",
+  "pred": -0.061088,
+  "act": -0.072097,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "MSTRc",
+  "pred": -0.058653,
+  "act": -0.057653,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "TSLAc",
+  "pred": 0.00171,
+  "act": -0.001503,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "ORCLc",
+  "pred": -0.007701,
+  "act": -0.026331,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "HOODc",
+  "pred": -0.028642,
+  "act": -0.020779,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "AAPLc",
+  "pred": 0.010389,
+  "act": 0.009765,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "TTWOc",
+  "pred": 0.010234,
+  "act": 0.008614,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "MSFTc",
+  "pred": 0.012028,
+  "act": 0.013206,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "HIMSc",
+  "pred": -0.014664,
+  "act": -0.023095,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "NFLXc",
+  "pred": 0.006604,
+  "act": 0.006779,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "MRNAc",
+  "pred": 0.018929,
+  "act": 0.000269,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "INTCc",
+  "pred": -0.024584,
+  "act": -0.02509,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "PLTRc",
+  "pred": 0.007856,
+  "act": 0.005005,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "BEc",
+  "pred": -0.011682,
+  "act": -0.041892,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "CRCLc",
+  "pred": -0.046498,
+  "act": -0.055283,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "AVGOc",
+  "pred": -0.009143,
+  "act": -0.009382,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "SOXXc",
+  "pred": -0.014087,
+  "act": -0.021038,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "IQQc",
+  "pred": 0.002461,
+  "act": -0.003548,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "MRVLc",
+  "pred": -0.018079,
+  "act": -0.025836,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "SKHYc",
+  "pred": -0.047062,
+  "act": -0.055511,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "IVVc",
+  "pred": 0.006056,
+  "act": -0.019477,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "LLYc",
+  "pred": -0.003317,
+  "act": -0.003774,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "MCDc",
+  "pred": 0.008434,
+  "act": -0.016555,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "NOWc",
+  "pred": 0.002001,
+  "act": -0.027041,
+  "weekend": false,
+  "made_at": "2026-12-18T08:48:50-05:00",
+  "source": "live"
  }
 ]
