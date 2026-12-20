@@ -1,14 +1,14 @@
-# Gapcast brief: 2026-12-20 06:51 ET
+# Gapcast brief: 2026-12-20 08:49 ET
 
 NYSE is closed until Monday, Dec 21. Base never closed.
 
-Across 27 tokenized stocks on Base, $84.8M traded in the last 24 hours. The volume-weighted tape implies the market opens −0.26% on Monday, Dec 21.
+Across 29 tokenized stocks on Base, $86.6M traded in the last 24 hours. The volume-weighted tape implies the market opens +0.38% on Monday, Dec 21.
 
-Biggest implied gaps up: CRCL +2.66%, IVV +2.43%, HOOD +1.57%.
+Biggest implied gaps up: MSTR +5.24%, CRCL +3.57%, HOOD +2.78%.
 
-Biggest implied gaps down: ANT −1.93%, SKHY −1.31%, MRNA −1.26%.
+Biggest implied gaps down: ANT −1.12%, MRNA −1.06%, SKHY −1.03%.
 
-High-confidence calls (move at least twice the usual error, liquid pool): CRCL.
+High-confidence calls (move at least twice the usual error, liquid pool): MSTR, HOOD, CRCL.
 
 Last graded open (Friday, Dec 18): called the direction on 24 of 27 clear calls, typical miss 0.88% versus 2.06% for 'no change'.
 
