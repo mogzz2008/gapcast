@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T05:32:20-05:00",
+ "generated_at": "2026-12-21T06:27:44-05:00",
  "lines": [
   "NYSE is closed until Monday, Dec 21. Base never closed.",
-  "Across 33 tokenized stocks on Base, $135.2M traded in the last 24 hours. The volume-weighted tape implies the market opens +1.31% on Monday, Dec 21.",
-  "Biggest implied gaps up: ORCL +5.50%, CRWV +3.76%, BE +3.35%.",
-  "Biggest implied gaps down: ANT \u22122.07%, SOXX \u22120.88%, MCD \u22120.50%.",
-  "High-confidence calls (move at least twice the usual error, liquid pool): NVDA, GOOGL, ORCL, BE.",
+  "Across 33 tokenized stocks on Base, $137.9M traded in the last 24 hours. The volume-weighted tape implies the market opens +1.25% on Monday, Dec 21.",
+  "Biggest implied gaps up: ORCL +4.57%, GOOGL +3.34%, CRWV +2.97%.",
+  "Biggest implied gaps down: ANT \u22122.30%, SOXX \u22120.77%, MCD \u22120.41%.",
+  "High-confidence calls (move at least twice the usual error, liquid pool): NVDA, GOOGL, ORCL, TSLA, BE.",
   "Last graded open (Friday, Dec 18): called the direction on 24 of 27 clear calls, typical miss 0.88% versus 2.06% for 'no change'.",
   "Track record since the pools opened: 700 opens, direction right 93% of the time when the tape moved over half a percent; the tape explains 74% of opening gaps.",
-  "Onchain flows: net $-77.8K of tokenized stock minted minus redeemed since 05:00 ET; largest: 2,656.57 NVDAc redeemed.",
+  "Onchain flows: net $-40.1K of tokenized stock minted minus redeemed since 06:00 ET; largest: 2,656.57 NVDAc redeemed.",
   "Research only. Not investment advice. Coinbase tokenized stocks are not available to US persons."
  ]
 }
