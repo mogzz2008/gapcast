@@ -1,4 +1,4 @@
-# Gapcast brief: 2026-12-22 10:32 ET
+# Gapcast brief: 2026-12-22 10:44 ET
 
 NYSE is open. Gapcast is grading this morning's call.
 
