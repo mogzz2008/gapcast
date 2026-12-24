@@ -3697,5 +3697,113 @@
   "weekend": false,
   "made_at": "2026-12-23T08:41:47-05:00",
   "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "ANTc",
+  "pred": 0.017406,
+  "act": 0.019369,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "SNDKc",
+  "pred": -0.010341,
+  "act": -0.016852,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "METAc",
+  "pred": 0.003675,
+  "act": 0.004085,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "SPCXc",
+  "pred": 0.015315,
+  "act": 0.023878,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "HOODc",
+  "pred": 0.007885,
+  "act": 0.006971,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "HIMSc",
+  "pred": -0.002372,
+  "act": -0.002285,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "CRCLc",
+  "pred": -0.010394,
+  "act": -0.008371,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "PLTRc",
+  "pred": -0.007855,
+  "act": -0.000802,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "IQQc",
+  "pred": 0.008302,
+  "act": -0.001324,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "MRNAc",
+  "pred": -0.005243,
+  "act": -0.00353,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "BEc",
+  "pred": -0.013177,
+  "act": -0.013767,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "SKHYc",
+  "pred": -0.016854,
+  "act": -0.015478,
+  "weekend": false,
+  "made_at": "2026-12-23T08:41:47-05:00",
+  "source": "live"
  }
 ]
