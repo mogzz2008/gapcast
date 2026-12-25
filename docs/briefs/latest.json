@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T03:08:50-05:00",
+ "generated_at": "2026-12-25T05:06:20-05:00",
  "lines": [
   "NYSE is closed until Monday, Dec 28. Base never closed.",
-  "Across 31 tokenized stocks on Base, $125.0M traded in the last 24 hours. The volume-weighted tape implies the market opens +0.33% on Monday, Dec 28.",
-  "Biggest implied gaps up: SOXX +3.33%, IQQ +3.04%, CRCL +1.91%.",
-  "Biggest implied gaps down: MRNA \u22121.20%, AVGO \u22121.06%, MRVL \u22120.73%.",
+  "Across 30 tokenized stocks on Base, $120.8M traded in the last 24 hours. The volume-weighted tape implies the market opens \u22120.33% on Monday, Dec 28.",
+  "Biggest implied gaps up: SOXX +3.25%, IQQ +3.14%, MSTR +2.34%.",
+  "Biggest implied gaps down: MRNA \u22121.36%, META \u22121.16%, ORCL \u22121.09%.",
   "High-confidence calls (move at least twice the usual error, liquid pool): SOXX, IQQ.",
   "Last graded open (Thursday, Dec 24): called the direction on 15 of 17 clear calls, typical miss 0.51% versus 0.99% for 'no change'.",
   "Track record since the pools opened: 700 opens, direction right 93% of the time when the tape moved over half a percent; the tape explains 74% of opening gaps.",
-  "Onchain flows: net $23.3K of tokenized stock minted minus redeemed since 03:00 ET; largest: 218.97 IVVc created.",
+  "Onchain flows: net $53.2K of tokenized stock minted minus redeemed since 05:00 ET; largest: 218.97 IVVc created.",
   "Research only. Not investment advice. Coinbase tokenized stocks are not available to US persons."
  ]
 }
