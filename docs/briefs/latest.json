@@ -1,12 +1,13 @@
 {
- "generated_at": "2026-12-27T16:29:27-05:00",
+ "generated_at": "2026-12-27T20:42:34-05:00",
  "lines": [
   "NYSE is closed until Monday, Dec 28. Base never closed.",
-  "Across 29 tokenized stocks on Base, $63.0M traded in the last 24 hours. The volume-weighted tape implies the market opens +0.35% on Monday, Dec 28.",
-  "Biggest implied gaps up: NVDA +1.28%, SNDK +1.19%, BE +0.77%.",
-  "Biggest implied gaps down: TTWO \u22121.17%, MRNA \u22121.15%, ORCL \u22120.93%.",
+  "Across 30 tokenized stocks on Base, $80.3M traded in the last 24 hours. The volume-weighted tape implies the market opens \u22121.44% on Monday, Dec 28.",
+  "Biggest implied gaps up: LLY +0.68%.",
+  "Biggest implied gaps down: MRVL \u22123.26%, AVGO \u22122.47%, BE \u22122.42%.",
   "Last graded open (Thursday, Dec 24): called the direction on 15 of 17 clear calls, typical miss 0.51% versus 0.99% for 'no change'.",
   "Track record since the pools opened: 700 opens, direction right 93% of the time when the tape moved over half a percent; the tape explains 74% of opening gaps.",
+  "Onchain flows: net $199.7K of tokenized stock minted minus redeemed since 20:00 ET; largest: 396.66 GOOGLc created.",
   "Research only. Not investment advice. Coinbase tokenized stocks are not available to US persons."
  ]
 }
