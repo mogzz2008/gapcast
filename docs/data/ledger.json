@@ -4957,5 +4957,311 @@
   "weekend": false,
   "made_at": "2026-12-30T02:46:31-05:00",
   "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "ANTc",
+  "pred": 0.00515,
+  "act": -0.003456,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "NVDAc",
+  "pred": -0.010124,
+  "act": -0.00889,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "SNDKc",
+  "pred": -0.007738,
+  "act": -0.006137,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "MSTRc",
+  "pred": 0.067368,
+  "act": 0.06123,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "SPCXc",
+  "pred": -0.000435,
+  "act": 0.005232,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "METAc",
+  "pred": -0.011184,
+  "act": -0.00156,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "AMDc",
+  "pred": -0.011551,
+  "act": -0.009618,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "AMZNc",
+  "pred": -0.012545,
+  "act": -0.000681,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "GOOGLc",
+  "pred": -0.010221,
+  "act": -0.005655,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "MUc",
+  "pred": -0.017595,
+  "act": -0.01811,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "ORCLc",
+  "pred": -0.007338,
+  "act": -0.004849,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "HOODc",
+  "pred": 0.015488,
+  "act": 0.014371,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "TSLAc",
+  "pred": -0.007207,
+  "act": -0.000465,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "TTWOc",
+  "pred": 0.00196,
+  "act": -0.003159,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "SOXXc",
+  "pred": -0.008724,
+  "act": -0.006567,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "AAPLc",
+  "pred": -0.008158,
+  "act": -0.000118,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "MSFTc",
+  "pred": -0.00767,
+  "act": -0.001688,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "IVVc",
+  "pred": -0.001521,
+  "act": -0.001884,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "IQQc",
+  "pred": -0.003597,
+  "act": -0.002206,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "HIMSc",
+  "pred": -0.005519,
+  "act": -0.007323,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "CRCLc",
+  "pred": 0.034874,
+  "act": 0.037344,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "INTCc",
+  "pred": -0.010421,
+  "act": -0.004773,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "NFLXc",
+  "pred": -0.004179,
+  "act": -0.003292,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "PLTRc",
+  "pred": 0.007311,
+  "act": 0.006458,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "BEc",
+  "pred": -0.011691,
+  "act": -0.012336,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "MRNAc",
+  "pred": 0.014243,
+  "act": 0.003155,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "CRWVc",
+  "pred": -0.004546,
+  "act": -0.012449,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "AVGOc",
+  "pred": -0.013346,
+  "act": -0.007717,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "MRVLc",
+  "pred": -0.007285,
+  "act": -0.005761,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "SKHYc",
+  "pred": -0.006015,
+  "act": -0.002068,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "NOWc",
+  "pred": 0.011078,
+  "act": -0.002715,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "LLYc",
+  "pred": -0.006284,
+  "act": -0.001732,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "WDCc",
+  "pred": -0.01066,
+  "act": -0.011252,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "MCDc",
+  "pred": -0.005632,
+  "act": -0.003256,
+  "weekend": false,
+  "made_at": "2026-12-31T04:51:38-05:00",
+  "source": "live"
  }
 ]
