@@ -1,250 +1,250 @@
 {
- "made_at": "2027-01-01T15:48:17-05:00",
+ "made_at": "2027-01-01T16:03:11-05:00",
  "phase": "weekend",
  "last_session": "2026-12-31",
  "target_open": "2027-01-04",
- "base_block": 78232884,
- "market_move": -0.0016334039359098473,
+ "base_block": 78235674,
+ "market_move": -0.0014632478962023456,
  "forecasts": [
   {
    "symbol": "NVDAc",
    "ticker": "NVDA",
-   "implied_gap": 0.00029058646979973624,
-   "implied_open": 134.8891916907417,
+   "implied_gap": -0.0006201097595625038,
+   "implied_open": 134.76638429865378,
    "last_close": 134.85000610351562,
-   "dex_price": 134.687933519544,
+   "dex_price": 134.565309359269,
    "dex_close": 134.64880639823,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 13085478.57
+   "vol24": 13148995.07
   },
   {
    "symbol": "ANTc",
    "ticker": "ANT",
-   "implied_gap": -0.014843295532036116,
-   "implied_open": 142.55217213005471,
+   "implied_gap": -0.013453256234294497,
+   "implied_open": 142.75331081219585,
    "last_close": 144.6999969482422,
-   "dex_price": 141.975339752231,
+   "dex_price": 142.175664533731,
    "dex_close": 144.114473472426,
    "band": 0.01186,
    "confidence": "medium",
-   "vol24": 11849552.55
+   "vol24": 11666101.43
   },
   {
    "symbol": "SNDKc",
    "ticker": "SNDK",
-   "implied_gap": -0.003223363310501548,
-   "implied_open": 83.49997550936631,
+   "implied_gap": -0.0033466815963556495,
+   "implied_open": 83.48964513697427,
    "last_close": 83.7699966430664,
-   "dex_price": 665.729452529111,
+   "dex_price": 665.647090431218,
    "dex_close": 667.882279765441,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 10517545.55
+   "vol24": 10475529.63
   },
   {
    "symbol": "SPCXc",
    "ticker": "SPCX",
-   "implied_gap": 0.009057283734499322,
-   "implied_open": 153.7197829088355,
+   "implied_gap": 0.009512167397223381,
+   "implied_open": 153.78907988434904,
    "last_close": 152.33999633789062,
-   "dex_price": 153.045574323171,
+   "dex_price": 153.114567365027,
    "dex_close": 151.67183943883998,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 7594904.4
-  },
-  {
-   "symbol": "MSTRc",
-   "ticker": "MSTR",
-   "implied_gap": -0.002179518487244625,
-   "implied_open": 63.96029134241439,
-   "last_close": 64.0999984741211,
-   "dex_price": 63.6422934847959,
-   "dex_close": 63.78130602040799,
-   "band": 0.01186,
-   "confidence": "low",
-   "vol24": 6129676.02
+   "vol24": 7578756.17
   },
   {
    "symbol": "MUc",
    "ticker": "MU",
-   "implied_gap": -0.0025998438913482635,
-   "implied_open": 678.2620573792741,
+   "implied_gap": -0.003633997003142597,
+   "implied_open": 677.5588022083632,
    "last_close": 680.030029296875,
-   "dex_price": 675.940595285108,
+   "dex_price": 675.239747119283,
    "dex_close": 677.702516031564,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 6047436.43
+   "vol24": 6085846.14
+  },
+  {
+   "symbol": "MSTRc",
+   "ticker": "MSTR",
+   "implied_gap": 0.00030768154648885826,
+   "implied_open": 64.11972086078154,
+   "last_close": 64.0999984741211,
+   "dex_price": 63.9257202363875,
+   "dex_close": 63.906057521779196,
+   "band": 0.01186,
+   "confidence": "low",
+   "vol24": 5420359.01
   },
   {
    "symbol": "TSLAc",
    "ticker": "TSLA",
-   "implied_gap": 0.010168922440783712,
-   "implied_open": 393.95576819775033,
+   "implied_gap": 0.009500854944176407,
+   "implied_open": 393.6952285612726,
    "last_close": 389.989990234375,
-   "dex_price": 392.367631914089,
+   "dex_price": 392.108142579405,
    "dex_close": 388.4178410141989,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 4216033.55
+   "vol24": 4225339.77
   },
   {
    "symbol": "METAc",
    "ticker": "META",
-   "implied_gap": -0.0010026999264063363,
-   "implied_open": 702.4249764786624,
+   "implied_gap": -0.0019878535760037286,
+   "implied_open": 701.7322853882107,
    "last_close": 703.1300048828125,
-   "dex_price": 700.769147818985,
+   "dex_price": 700.078089611472,
    "dex_close": 701.4725142574069,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 4174559.85
+   "vol24": 4139482.4
   },
   {
    "symbol": "HOODc",
    "ticker": "HOOD",
-   "implied_gap": -0.0028985177349825086,
-   "implied_open": 69.75721878638696,
+   "implied_gap": -0.0039710337888521074,
+   "implied_open": 69.68218556424016,
    "last_close": 69.95999908447266,
-   "dex_price": 69.5292012502456,
+   "dex_price": 69.4544132914671,
    "dex_close": 69.7313187142225,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 3589229.59
+   "vol24": 3615979.84
   },
   {
    "symbol": "TTWOc",
    "ticker": "TTWO",
-   "implied_gap": 0.004024871960890186,
-   "implied_open": 205.67450114926984,
+   "implied_gap": 0.0060117016760290465,
+   "implied_open": 206.0815032285427,
    "last_close": 204.85000610351562,
-   "dex_price": 204.783136300188,
+   "dex_price": 205.188374488726,
    "dex_close": 203.962214501958,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 3572765.77
+   "vol24": 3409638.68
   },
   {
    "symbol": "AMDc",
    "ticker": "AMD",
-   "implied_gap": -0.001999381182684834,
-   "implied_open": 465.4375437247814,
+   "implied_gap": -0.0008812509797071488,
+   "implied_open": 465.95900610208446,
    "last_close": 466.3699951171875,
-   "dex_price": 463.719226193751,
+   "dex_price": 464.238763419212,
    "dex_close": 464.64823513164094,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 3430272.56
+   "vol24": 3366426.26
   },
   {
    "symbol": "GOOGLc",
    "ticker": "GOOGL",
-   "implied_gap": -0.0005596737291139187,
-   "implied_open": 281.0925917636867,
+   "implied_gap": 0.0007056526769519955,
+   "implied_open": 281.44846481539275,
    "last_close": 281.25,
-   "dex_price": 280.277167011318,
+   "dex_price": 280.63200770677,
    "dex_close": 280.434118620257,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 3368687.99
+   "vol24": 3295462.43
   },
   {
    "symbol": "AMZNc",
    "ticker": "AMZN",
-   "implied_gap": -0.0011967465844970882,
-   "implied_open": 269.6968435140738,
+   "implied_gap": -0.0019048391709272083,
+   "implied_open": 269.5056443616653,
    "last_close": 270.0199890136719,
-   "dex_price": 268.171703146153,
+   "dex_price": 267.981585228296,
    "dex_close": 268.493021252298,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 2863366.94
+   "vol24": 2780104.18
   },
   {
    "symbol": "ORCLc",
    "ticker": "ORCL",
-   "implied_gap": -0.005016691540669194,
-   "implied_open": 110.48294748225852,
+   "implied_gap": -0.0053719673575864935,
+   "implied_open": 110.44349765522276,
    "last_close": 111.04000091552734,
-   "dex_price": 110.138343085844,
+   "dex_price": 110.099016305705,
    "dex_close": 110.69365902869899,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 2387779.31
-  },
-  {
-   "symbol": "SOXXc",
-   "ticker": "SOXX",
-   "implied_gap": -0.0024398339687212722,
-   "implied_open": 135.33898589887636,
-   "last_close": 135.6699981689453,
-   "dex_price": 135.689492628005,
-   "dex_close": 136.02136216789398,
-   "band": 0.01186,
-   "confidence": "low",
-   "vol24": 1514344.61
+   "vol24": 2438318.09
   },
   {
    "symbol": "HIMSc",
    "ticker": "HIMS",
-   "implied_gap": 0.004095093407650685,
-   "implied_open": 12.049141120891807,
+   "implied_gap": 0.005577643056660309,
+   "implied_open": 12.066931716679925,
    "last_close": 12.0,
-   "dex_price": 11.9920055324405,
+   "dex_price": 12.0097117673477,
    "dex_close": 11.943097432876199,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 1511309.48
+   "vol24": 1501719.72
   },
   {
    "symbol": "AAPLc",
    "ticker": "AAPL",
-   "implied_gap": -0.0022066152221991153,
-   "implied_open": 336.585629088991,
+   "implied_gap": -0.002368258700609638,
+   "implied_open": 336.53110189658935,
    "last_close": 337.3299865722656,
-   "dex_price": 335.333111285896,
+   "dex_price": 335.278787002571,
    "dex_close": 336.07469883213497,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 1469278.89
+   "vol24": 1468205.95
+  },
+  {
+   "symbol": "SOXXc",
+   "ticker": "SOXX",
+   "implied_gap": -0.002251382015149961,
+   "implied_open": 135.36455317507233,
+   "last_close": 135.6699981689453,
+   "dex_price": 135.715126119433,
+   "dex_close": 136.02136216789398,
+   "band": 0.01186,
+   "confidence": "low",
+   "vol24": 1457332.94
   },
   {
    "symbol": "IVVc",
    "ticker": "IVV",
-   "implied_gap": 0.005723616891974093,
-   "implied_open": 730.0044627672402,
+   "implied_gap": 0.006060460548034552,
+   "implied_open": 730.2489607267679,
    "last_close": 725.8499755859375,
-   "dex_price": 728.964608085222,
+   "dex_price": 729.20875776969,
    "dex_close": 724.816038762189,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 1423208.22
+   "vol24": 1400086.68
   },
   {
    "symbol": "MSFTc",
    "ticker": "MSFT",
-   "implied_gap": -0.0036774477006110695,
-   "implied_open": 455.6282639596054,
+   "implied_gap": -0.004613639985725171,
+   "implied_open": 455.2001338679855,
    "last_close": 457.30999755859375,
-   "dex_price": 454.463280774754,
+   "dex_price": 454.03624535701,
    "dex_close": 456.14071439606494,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 942296.71
+   "vol24": 981759.66
   },
   {
    "symbol": "CRCLc",
    "ticker": "CRCL",
-   "implied_gap": 0.005239562986941948,
-   "implied_open": 44.11996380594734,
+   "implied_gap": 0.0039162739596609875,
+   "implied_open": 44.061884651347654,
    "last_close": 43.88999938964844,
-   "dex_price": 43.9600902017675,
+   "dex_price": 43.902221503455,
    "dex_close": 43.73095908715099,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 919568.08
+   "vol24": 922449.35
   },
   {
    "symbol": "IQQc",
@@ -256,55 +256,43 @@
    "dex_close": 22.572006062925496,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 889215.78
+   "vol24": 869511.67
   },
   {
    "symbol": "PLTRc",
    "ticker": "PLTR",
-   "implied_gap": -0.00973461902094619,
-   "implied_open": 208.49046666281973,
+   "implied_gap": -0.011638816329534118,
+   "implied_open": 208.08955697425418,
    "last_close": 210.5399932861328,
-   "dex_price": 207.788808699652,
+   "dex_price": 207.389248240526,
    "dex_close": 209.831437805304,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 725527.51
+   "vol24": 740632.1
   },
   {
    "symbol": "INTCc",
    "ticker": "INTC",
-   "implied_gap": 0.0016955581638253836,
-   "implied_open": 55.61413784779542,
+   "implied_gap": -0.003421818386547981,
+   "implied_open": 55.33002109937615,
    "last_close": 55.52000045776367,
-   "dex_price": 55.4320218907968,
+   "dex_price": 55.1488355207946,
    "dex_close": 55.33819276628059,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 375569.55
+   "vol24": 334220.63
   },
   {
    "symbol": "NFLXc",
    "ticker": "NFLX",
-   "implied_gap": -0.007044588272004604,
-   "implied_open": 61.90084051863621,
+   "implied_gap": -0.00036656346152019736,
+   "implied_open": 62.317148586340785,
    "last_close": 62.34000015258789,
-   "dex_price": 61.7358975421165,
+   "dex_price": 62.1510963019141,
    "dex_close": 62.173886977140604,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 304291.53
-  },
-  {
-   "symbol": "BEc",
-   "ticker": "BE",
-   "implied_gap": -0.005088593178840584,
-   "implied_open": 204.49408387831807,
-   "last_close": 205.5399932861328,
-   "dex_price": 203.623132871079,
-   "dex_close": 204.66458769597898,
-   "band": 0.01186,
-   "confidence": "low",
-   "vol24": 181150.65
+   "vol24": 296354.77
   },
   {
    "symbol": "MRNAc",
@@ -316,55 +304,67 @@
    "dex_close": 255.16092074684198,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 180463.69
+   "vol24": 168158.97
+  },
+  {
+   "symbol": "BEc",
+   "ticker": "BE",
+   "implied_gap": -0.005169887049046973,
+   "implied_open": 204.47737473678163,
+   "last_close": 205.5399932861328,
+   "dex_price": 203.606494894651,
+   "dex_close": 204.66458769597898,
+   "band": 0.01186,
+   "confidence": "low",
+   "vol24": 167429.39
   },
   {
    "symbol": "AVGOc",
    "ticker": "AVGO",
-   "implied_gap": -0.0008740617800362394,
-   "implied_open": 386.5118752985738,
+   "implied_gap": -0.00038049208267465495,
+   "implied_open": 386.7028127390106,
    "last_close": 386.8500061035156,
-   "dex_price": 385.704738073745,
+   "dex_price": 385.895276787194,
    "dex_close": 386.042162773708,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 152325.51
+   "vol24": 143312.83
   },
   {
    "symbol": "SKHYc",
    "ticker": "SKHY",
-   "implied_gap": -0.0018364518313370715,
-   "implied_open": 115.02836515864934,
+   "implied_gap": -0.0003092946363255633,
+   "implied_open": 115.20435475054009,
    "last_close": 115.23999786376953,
-   "dex_price": 115.216200049195,
+   "dex_price": 115.392477022252,
    "dex_close": 115.42817833869299,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 72744.11
-  },
-  {
-   "symbol": "CRWVc",
-   "ticker": "CRWV",
-   "implied_gap": -0.007454158836696201,
-   "implied_open": 51.185588725890625,
-   "last_close": 51.56999969482422,
-   "dex_price": 50.9529619729276,
-   "dex_close": 51.33562588223499,
-   "band": 0.01186,
-   "confidence": "low",
-   "vol24": 56381.05
+   "vol24": 67955.5
   },
   {
    "symbol": "MRVLc",
    "ticker": "MRVL",
-   "implied_gap": -0.005831146817215083,
-   "implied_open": 154.6330167493327,
+   "implied_gap": -0.0043137372907412486,
+   "implied_open": 154.86903461689278,
    "last_close": 155.5399932861328,
-   "dex_price": 154.250060457089,
+   "dex_price": 154.48549381476,
    "dex_close": 155.154790821765,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 43754.26
+   "vol24": 38872.56
+  },
+  {
+   "symbol": "CRWVc",
+   "ticker": "CRWV",
+   "implied_gap": -0.008555709244068788,
+   "implied_open": 51.128781771718586,
+   "last_close": 51.56999969482422,
+   "dex_price": 50.8964131933243,
+   "dex_close": 51.33562588223499,
+   "band": 0.01186,
+   "confidence": "low",
+   "vol24": 35559.21
   },
   {
    "symbol": "LLYc",
@@ -376,7 +376,7 @@
    "dex_close": 1322.96218680379,
    "band": 0.01186,
    "confidence": "low",
-   "vol24": 15509.51
+   "vol24": 13522.62
   }
  ]
 }
